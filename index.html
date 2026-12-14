@@ -2,125 +2,1032 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>名古屋親子旅行｜2026.12.30–2027.01.03</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>名古屋跨年小旅行</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#28322f;--muted:#6e7974;--paper:#fbfaf6;--card:#fff;--green:#557b68;--sage:#e9efe8;--gold:#c99b55;--line:#e7e5dc}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.65}
-header{padding:38px 20px 28px;background:linear-gradient(135deg,#e7eee6,#f7eee0);border-bottom:1px solid var(--line)}
-.wrap{max-width:980px;margin:auto;padding:0 18px}.eyebrow{letter-spacing:.12em;color:var(--green);font-size:.8rem;font-weight:700}.hero{font-size:clamp(1.8rem,5vw,3rem);line-height:1.2;margin:10px 0}.sub{color:#53635a;max-width:680px}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.pill{background:#fff9;border:1px solid #ffffffa8;padding:6px 11px;border-radius:99px;font-size:.9rem}
-nav{position:sticky;top:0;background:#fbfaf6ed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:4;padding:10px 12px;display:flex;gap:8px;overflow:auto}
-nav a{white-space:nowrap;text-decoration:none;color:var(--ink);border:1px solid var(--line);padding:6px 11px;border-radius:99px;font-size:.88rem}
-main{padding:22px 0 55px}.section{margin:26px 0}.section h2{font-size:1.45rem;margin:0 0 12px}.section h3{font-size:1.05rem;margin:0 0 5px}.muted{color:var(--muted);font-size:.92rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 3px 12px #29362a08}.card p{margin:7px 0}.tag{display:inline-block;background:var(--sage);color:#3d6550;padding:2px 8px;border-radius:7px;font-size:.8rem;margin-bottom:6px}
-.day{background:white;border:1px solid var(--line);border-radius:18px;margin:14px 0;overflow:hidden}.dayhead{padding:14px 17px;background:#edf1e9;display:flex;justify-content:space-between;gap:12px;align-items:center}.dayhead h3{margin:0;font-size:1.1rem}.daybody{padding:7px 17px 14px}.event{display:grid;grid-template-columns:85px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid #efeee8}.event:last-child{border-bottom:0}.time{font-weight:750;color:var(--green);font-variant-numeric:tabular-nums}.event p{margin:3px 0}.money{font-weight:700;color:#986d2e}.notice{border-left:4px solid var(--gold);background:#fff8eb;padding:12px 14px;border-radius:0 10px 10px 0;margin:12px 0}.small{font-size:.85rem}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;background:white;border-radius:12px;overflow:hidden}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:.93rem}th{background:#edf1e9}a{color:#326b57}footer{border-top:1px solid var(--line);padding:25px 18px;color:var(--muted);font-size:.85rem}
-@media(max-width:520px){.event{grid-template-columns:72px 1fr;gap:8px}.dayhead{align-items:flex-start;flex-direction:column}.card{padding:14px}}
+:root{
+  color-scheme: light;
+  --paper:#FFFCF6; --wash:#FBF3E3; --ink:#3E3A39; --ink-soft:#7A7270;
+  --coral:#F2A497; --coral-soft:#FCE3DD; --yama:#F6D27A; --yama-soft:#FDF1CF;
+  --mizu:#A8D3E6; --mizu-soft:#E2F1F7; --waka:#B9DAA5; --waka-soft:#E7F2DF;
+  --fur:#D9A574; --fur-dark:#B9814F; --cream:#FFF1DD;
+  --line:3px solid var(--ink); --r-big:26px; --r-mid:18px;
+  --head-h:64px;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(var(--head-h) + env(safe-area-inset-top,0px) + 8px);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Huninn","PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;font-size:16px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--paper)}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:3px dashed var(--ink);outline-offset:3px}
+
+/* header */
+.top{position:fixed;left:0;right:0;top:0;padding-top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:var(--line)}
+.top-in{max-width:640px;margin:0 auto;height:var(--head-h);display:flex;align-items:center;gap:10px;padding:0 14px}
+.brand{display:flex;align-items:center;gap:6px;font-size:18px;white-space:nowrap;text-decoration:none}
+.brand svg{width:34px;height:34px}
+.nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-left:auto;padding:4px 2px}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;text-decoration:none;font-size:14px;padding:4px 11px;border:2.5px solid var(--ink);border-radius:999px;background:var(--paper)}
+.nav a.on{background:var(--yama)}
+
+main{max-width:640px;margin:0 auto;padding:calc(var(--head-h) + 10px) 16px 40px}
+section{margin-top:34px}
+h2{font-size:24px;font-weight:400;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+h2 .dot{width:16px;height:16px;border-radius:50%;border:var(--line);flex:none}
+.sub{color:var(--ink-soft);font-size:14px;margin:-6px 0 14px}
+
+.card{background:var(--paper);border:var(--line);border-radius:var(--r-big);padding:16px}
+.note{border:2.5px dashed var(--ink);border-radius:var(--r-mid);padding:10px 14px;font-size:14px;background:var(--yama-soft);margin-top:12px}
+
+/* hero */
+.hero{margin-top:6px;text-align:center}
+.hero-art{background:var(--mizu-soft);border:var(--line);border-radius:var(--r-big);overflow:hidden}
+.hero-art svg{display:block;width:100%;height:auto}
+.hero h1{font-weight:400;font-size:clamp(30px,8.5vw,42px);line-height:1.25;margin:18px 0 4px;letter-spacing:.04em}
+.hero .dates{margin:0;color:var(--ink-soft)}
+.ticket{display:flex;margin:18px auto 0;max-width:420px;border:var(--line);border-radius:var(--r-mid);background:var(--coral-soft);text-align:left}
+.ticket .l{flex:1;padding:12px 16px;border-right:3px dashed var(--ink)}
+.ticket .r{padding:12px 16px;display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:104px;background:var(--yama);border-radius:0 15px 15px 0}
+.ticket .big{font-size:40px;line-height:1}
+.ticket small{font-size:13px;color:var(--ink-soft)}
+.sync{display:inline-flex;align-items:center;gap:6px;font-size:13px;margin-top:12px;padding:3px 12px;border:2px solid var(--ink);border-radius:999px;background:var(--paper)}
+.sync i{width:9px;height:9px;border-radius:50%;background:var(--ink-soft);display:inline-block}
+.sync.live i{background:#6BAA4F}
+button.sync{cursor:pointer;background:var(--yama-soft)}
+
+/* flights */
+.flights{display:grid;gap:10px}
+.flight{position:relative;padding:10px 14px;border-radius:var(--r-mid)}
+.flight .tag{display:inline-block;font-size:13px;padding:2px 12px;border:2px solid var(--ink);border-radius:999px;background:var(--mizu)}
+.flight.back .tag{background:var(--waka)}
+.route{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px;margin:6px 0 4px}
+.route .t{font-size:22px;line-height:1}
+.route .c{font-size:13px;color:var(--ink-soft)}
+.route .mid{position:relative;height:28px}
+.route .mid::before{content:"";position:absolute;left:4px;right:4px;top:50%;border-top:3px dashed var(--ink)}
+.route .mid svg{position:absolute;left:50%;top:50%;width:30px;height:30px;transform:translate(-50%,-50%)}
+.fmeta{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:12px;color:var(--ink-soft)}
+.flight .tag{font-size:12px;padding:0 10px}
+.pnr{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pnr b{font-weight:400;font-size:24px;letter-spacing:.12em}
+.btn{display:inline-flex;align-items:center;gap:6px;border:2.5px solid var(--ink);border-radius:999px;background:var(--paper);padding:5px 14px;font-size:14px;cursor:pointer;text-decoration:none;box-shadow:0 3px 0 var(--ink);transition:transform .12s, box-shadow .12s}
+.btn:active{transform:translateY(3px);box-shadow:0 0 0 var(--ink)}
+.btn.yellow{background:var(--yama)} .btn.coral{background:var(--coral)} .btn.mizu{background:var(--mizu)} .btn.waka{background:var(--waka)}
+.btn.small{padding:3px 11px;font-size:13px}
+
+/* day tabs */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:2.5px solid var(--ink);border-radius:var(--r-mid);background:var(--paper);padding:6px 12px;cursor:pointer;text-align:center;min-width:72px}
+.tab .d{font-size:19px;line-height:1.2;display:block}
+.tab .w{font-size:12px;color:var(--ink-soft)}
+.tab[aria-selected="true"]{background:var(--coral)}
+.tab[aria-selected="true"] .w{color:var(--ink)}
+.scene{border:var(--line);border-radius:var(--r-big);overflow:hidden;background:var(--wash)}
+.scene svg{display:block;width:100%;height:auto}
+.dayhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 4px;flex-wrap:wrap}
+.dayhead h3{font-weight:400;font-size:21px;margin:0}
+.bounce{animation:bounce .55s cubic-bezier(.28,1.6,.5,1)}
+@keyframes bounce{0%{transform:translateY(14px) scale(.97);opacity:.2}60%{transform:translateY(-6px) scale(1.01);opacity:1}100%{transform:none}}
+
+/* timeline */
+.tl{list-style:none;margin:10px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:58px;top:8px;bottom:8px;border-left:3px solid var(--ink)}
+.tl li{display:grid;grid-template-columns:48px 22px 1fr;gap:0 8px;margin-bottom:12px;align-items:start}
+.tl .time{font-size:15px;text-align:right;padding-top:10px;white-space:nowrap}
+.tl .pin{width:18px;height:18px;border-radius:50%;border:var(--line);background:var(--paper);margin:12px 0 0 1px;position:relative;z-index:1}
+.tl li.must .pin{background:var(--coral)}
+.tl .box{border:2.5px solid var(--ink);border-radius:var(--r-mid);padding:9px 12px;background:var(--paper)}
+.tl li.must .box{background:var(--coral-soft)}
+.tl .ttl{font-size:17px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.tl .memo{font-size:14px;color:var(--ink-soft);margin-top:2px}
+.tl .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;align-items:center}
+.pill{display:inline-block;font-size:12px;padding:1px 9px;border:2px solid var(--ink);border-radius:999px;line-height:1.5;white-space:nowrap}
+.must-b{background:var(--coral);font-size:12px;padding:1px 8px;border:2px solid var(--ink);border-radius:8px}
+.edit-tools{display:flex;gap:4px;margin-left:auto}
+.icon-btn{width:32px;height:32px;border:2px solid var(--ink);border-radius:10px;background:var(--paper);cursor:pointer;display:inline-grid;place-items:center;font-size:14px;padding:0}
+.tl li.go{margin:-6px 0 6px}
+.tl li.go .gochip{grid-column:3;justify-self:start;display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-soft);padding:1px 10px 1px 7px;border:2px dashed var(--ink);border-radius:999px;background:var(--wash)}
+.tl .baby{display:flex;gap:6px;align-items:flex-start;font-size:13px;margin-top:6px;padding:4px 9px;border-radius:10px;background:var(--mizu-soft);line-height:1.5}
+.tl .baby svg{flex:none;margin-top:1px}
+.add-row{margin:4px 0 0 78px}
+.empty{padding:18px;text-align:center;color:var(--ink-soft)}
+
+/* food */
+.food{display:grid;gap:12px}
+.food .card{padding:14px 16px}
+.food h4{font-weight:400;font-size:18px;margin:0}
+.food p{margin:4px 0 8px;font-size:14px}
+.food .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.food .row .btn{margin-left:auto}
+
+/* stay */
+.stays{display:grid;gap:12px}
+.stay h4{font-weight:400;font-size:18px;margin:0 0 2px}
+.stay .jp{font-size:13px;color:var(--ink-soft)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;margin:10px 0}
+.kv dt{color:var(--ink-soft)} .kv dd{margin:0}
+
+/* checklists */
+.list{list-style:none;padding:0;margin:0}
+.list li{border-bottom:2px dashed #D9D2C8}
+.list li:last-child{border-bottom:0}
+.list label{display:flex;gap:12px;align-items:flex-start;padding:10px 2px;cursor:pointer}
+.list input{appearance:none;-webkit-appearance:none;width:24px;height:24px;flex:none;border:2.5px solid var(--ink);border-radius:8px;background:var(--paper);margin:1px 0 0;display:grid;place-items:center;cursor:pointer}
+.list input:checked{background:var(--waka)}
+.list input:checked::after{content:"";width:11px;height:6px;border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(-45deg) translate(1px,-1px)}
+.list input:checked + span{text-decoration:line-through;text-decoration-thickness:2px;color:var(--ink-soft)}
+.list small{display:block;color:var(--ink-soft);font-size:13px}
+.progress{display:flex;align-items:center;gap:10px;margin-bottom:6px;font-size:14px}
+.bar{flex:1;height:14px;border:2.5px solid var(--ink);border-radius:999px;overflow:hidden;background:var(--paper)}
+.bar i{display:block;height:100%;background:var(--waka);transition:width .3s}
+.group-t{font-size:16px;margin:14px 0 2px;display:flex;align-items:center;gap:8px}
+.group-t .pill{background:var(--yama-soft)}
+
+/* fold */
+.fold{border:var(--line);border-radius:var(--r-big);background:var(--paper);margin-top:12px}
+.fold>summary{list-style:none;cursor:pointer;padding:12px 16px;display:flex;align-items:center;gap:10px}
+.fold>summary::-webkit-details-marker{display:none}
+.fold .sum{flex:1;display:grid;gap:4px;font-size:15px}
+.fold .sum small{font-size:13px;color:var(--ink-soft)}
+.fold .more{flex:none;font-size:13px;border:2px solid var(--ink);border-radius:999px;padding:1px 10px;background:var(--yama-soft)}
+.fold[open] .more{background:var(--yama)}
+.fold-body{padding:0 12px 14px}
+.fold-body .card{border-width:2.5px}
+/* steps */
+.steps{display:grid;gap:0}
+.step{display:grid;grid-template-columns:34px 1fr;gap:10px;position:relative;padding-bottom:12px}
+.step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;border-left:3px dashed var(--ink)}
+.step .n{width:32px;height:32px;border:2.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:var(--mizu);font-size:15px}
+.step b{font-weight:400;font-size:16px;display:block}
+.step small{display:block;font-size:13px;color:var(--ink-soft);line-height:1.6}
+/* ai */
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.chip{border:2px solid var(--ink);border-radius:999px;background:var(--mizu-soft);padding:3px 11px;font-size:13px;cursor:pointer}
+.chat{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
+.msg{max-width:88%;padding:9px 13px;border:2.5px solid var(--ink);border-radius:var(--r-mid);font-size:15px;line-height:1.65;overflow-wrap:anywhere}
+.msg.me{align-self:flex-end;background:var(--yama-soft);border-bottom-right-radius:6px}
+.msg.bot{align-self:flex-start;background:var(--paper);border-bottom-left-radius:6px;display:flex;gap:8px}
+.msg.bot svg{width:30px;height:30px;flex:none;margin-top:2px}
+.msg.bot .txt{min-width:0}
+.msg.bot.err{background:var(--coral-soft)}
+.ask{display:flex;gap:8px;align-items:flex-end}
+.ask textarea{flex:1;border:2.5px solid var(--ink);border-radius:14px;padding:8px 10px;background:#fff;font-size:16px;min-height:46px;max-height:140px;resize:vertical}
+.ai-ctx{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-soft);margin:0 0 10px;flex-wrap:wrap}
+.ai-ctx select{border:2px solid var(--ink);border-radius:10px;padding:2px 6px;background:#fff;font-size:14px}
+.thinking{display:inline-flex;gap:4px}
+.thinking i{width:7px;height:7px;border-radius:50%;background:var(--ink);animation:twinkle 1s infinite}
+.thinking i:nth-child(2){animation-delay:.2s}.thinking i:nth-child(3){animation-delay:.4s}
+footer{text-align:center;padding:30px 16px 40px;color:var(--ink-soft);font-size:13px}
+footer svg{width:90px;height:auto;display:block;margin:0 auto 6px}
+
+/* sheet */
+.sheet-bg{position:fixed;inset:0;background:rgba(62,58,57,.35);z-index:40;display:none}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;max-width:640px;margin:0 auto;background:var(--paper);border:var(--line);border-bottom:0;border-radius:var(--r-big) var(--r-big) 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom,0px));display:none;max-height:88vh;overflow:auto}
+.sheet.open,.sheet-bg.open{display:block}
+.sheet h3{font-weight:400;margin:0 0 10px;font-size:20px}
+.field{display:block;margin-bottom:10px;font-size:14px}
+.field input,.field select,.field textarea{display:block;width:100%;margin-top:3px;border:2.5px solid var(--ink);border-radius:12px;padding:8px 10px;background:#fff;font-size:16px}
+.field textarea{min-height:64px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.check-inline{display:flex;align-items:center;gap:8px;margin:4px 0 12px}
+.check-inline input{width:22px;height:22px}
+.sheet .acts{display:flex;gap:8px;justify-content:flex-end}
+
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:8px 16px;border-radius:999px;font-size:14px;z-index:50;opacity:0;pointer-events:none;transition:opacity .25s}
+.toast.show{opacity:1}
+
+/* motion */
+.bob{animation:bob 3.2s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+.drift{animation:drift 9s ease-in-out infinite alternate}
+.drift2{animation:drift 12s ease-in-out infinite alternate-reverse}
+.float{animation:float 4s ease-in-out infinite}
+.wave{animation:wave 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.twinkle{animation:twinkle 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-4px) rotate(-1.5deg)}}
+@keyframes drift{from{transform:translateX(-10px)}to{transform:translateX(12px)}}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(6px,-6px)}}
+@keyframes wave{0%,100%{transform:rotate(0)}50%{transform:rotate(-16deg)}}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+}
+@media (min-width:600px){ .food{grid-template-columns:1fr 1fr} .stays{grid-template-columns:1fr 1fr} }
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<div class="eyebrow">FAMILY TRIP · NAGOYA</div>
-<h1 class="hero">名古屋親子旅行</h1>
-<div class="sub">2026/12/30（三）— 2027/1/3（日）｜2 位大人＋1 位 2 歲多幼兒｜12/30 機場附近住宿｜12/31 起住龜島站附近</div>
-<div class="pills"><span class="pill">✈️ 去程 CI150</span><span class="pill">✈️ 回程 CI151</span><span class="pill">🧸 推車友善、保留午休</span><span class="pill">🚕 計程車費為估算</span></div>
-</div></header>
-<nav><a href="#plan">每日行程</a><a href="#weather">氣候穿搭</a><a href="#transport">交通與車資</a><a href="#food">餐廳推薦</a><a href="#check">出發前確認</a></nav>
-<main class="wrap">
-<section class="section" id="plan"><h2>每日行程總覽</h2>
-<div class="notice"><b>已依照你的更正：</b>12/30 住中部機場附近；樂高樂園只排在 12/31；1/2 不安排樂高，也不去吉卜力。CI151 若確認約 09:50 起飛，最後一天需很早出發，請以電子機票時間為準。</div>
-<div class="day"><div class="dayhead"><h3>12/30（三）｜抵達中部機場・住機場附近</h3><span class="tag">不進市區</span></div><div class="daybody">
-<div class="event"><div class="time">17:40</div><div><b>桃園機場出發</b><p>CI150，實際起飛時間依電子機票。</p></div></div>
-<div class="event"><div class="time">20:50</div><div><b>抵達中部國際機場、入境領行李</b><p>今晚不再移動到名古屋市區，直接入住機場島上的飯店，減少帶幼兒和行李轉車的疲累。</p></div></div>
-<div class="event"><div class="time">21:15–22:00</div><div><b>簡單晚餐／宵夜</b><p>首選先在航廈買飯糰、三明治、麵包或便當帶去飯店。若入境很快、餐廳仍營業，可考慮機場 T1 4F 的 Royal Host（家庭餐廳，通常營業至 21:00，時間可能趕不上）。不要把它當作保證能吃到的選項。</p><p class="muted">親子備案：便利商店／外帶熟食最穩；孩子可吃白飯、飯糰、麵包、香蕉或簡單熟食。</p></div></div>
-</div></div>
-<div class="day"><div class="dayhead"><h3>12/31（四）｜常滑散步＋樂高樂園</h3><span class="tag">樂高唯一安排日</span></div><div class="daybody">
-<div class="event"><div class="time">07:30–08:30</div><div><b>飯店早餐、退房、寄放行李</b><p>先問機場飯店是否可寄放行李；若不行，可先寄在機場置物櫃。行李不建議帶進樂園。</p></div></div>
-<div class="event"><div class="time">09:00–10:30</div><div><b>常滑散步：招財貓、陶器街／常滑牛乳</b><p>從機場搭名鐵到常滑站，車程約 5 分鐘，另加步行。冬天風大，安排短程拍照、喝飲料即可；年末店家營業狀況要先確認。</p></div></div>
-<div class="event"><div class="time">10:30–11:30</div><div><b>返回機場取行李，再前往名古屋站</b><p>搭名鐵由中部機場到名鐵名古屋約 30–40 分鐘；到名古屋站寄放行李、上廁所並簡單吃午餐。若不想折返，可考慮直接把行李寄放名古屋站，但需先確認常滑行程的路線與置物櫃。</p></div></div>
-<div class="event"><div class="time">12:00–13:00</div><div><b>名古屋站午餐、寄放行李</b><p>建議吃烏龍麵、飯糰或家庭餐廳簡餐，讓孩子先吃飽再去樂園。</p></div></div>
-<div class="event"><div class="time">13:00–16:30</div><div><b>樂高樂園 Japan</b><p>名古屋站搭青波線至金城埠頭，車程約 24 分鐘，另加候車、步行。此行程只有半天，建議優先玩幼兒適齡設施、樂高模型區與室內區，不追求玩遍全園。請先確認 12/31 是否營業及閉園時間。</p></div></div>
-<div class="event"><div class="time">16:30–17:30</div><div><b>返回名古屋站、取行李，再到龜島站住宿</b><p>青波線回名古屋站約 24 分鐘；之後搭地鐵東山線到龜島站 1 站，或短程計程車。入住與休息優先，不再安排其他景點。</p></div></div>
-<div class="event"><div class="time">18:00–19:30</div><div><b>晚餐：名古屋站家庭餐廳／烏龍麵</b><p>如果孩子還有精神，可在名古屋站先吃再回住宿；若已累，選外帶便當、烏龍麵或便利商店熟食。跨年夜部分店家可能提早打烊。</p></div></div>
-</div></div>
-<div class="day"><div class="dayhead"><h3>1/1（五）｜名古屋港水族館＋LaLaport</h3><span class="tag">親子日</span></div><div class="daybody">
-<div class="event"><div class="time">09:00</div><div><b>從龜島站出發去水族館</b><p>預留約 45–60 分鐘交通與步行；出發前查當日表演時間。</p></div></div>
-<div class="event"><div class="time">10:00–12:00</div><div><b>名古屋港水族館</b><p>先看海豚表演時刻，再安排企鵝、海洋生物區；以小孩興趣為主，不必全館走完。</p></div></div>
-<div class="event"><div class="time">12:00–12:45</div><div><b>午餐</b><p>可在港區商場／水族館周邊簡單用餐；元旦部分店家可能縮短營業。</p></div></div>
-<div class="event"><div class="time">13:00–15:30</div><div><b>LaLaport 名古屋港區（視體力）</b><p>當成室內休息、逛店或讓小孩推車午睡的備案；若水族館玩得久，直接回住宿更舒服。</p></div></div>
-<div class="event"><div class="time">17:00</div><div><b>回名古屋／晚餐</b><p>建議提早吃飯，讓小孩休息。</p></div></div>
-</div></div>
-<div class="day"><div class="dayhead"><h3>1/2（六）｜名古屋城＋大須商店街＋榮／熱田神宮</h3><span class="tag">市區觀光日</span></div><div class="daybody">
-<div class="event"><div class="time">08:30–09:15</div><div><b>早餐：Tsubame Bread & Milk 或住宿附近咖啡店</b><p>吐司、麵包、飲品類早餐；年末年始營業時間需確認。若店家未營業，就近吃便利商店早餐，避免耽誤行程。</p></div></div>
-<div class="event"><div class="time">09:30–11:00</div><div><b>名古屋城</b><p>從龜島站搭地鐵至市役所／名古屋城一帶，約 20–30 分鐘含步行與轉乘。主要看城外、庭園與拍照；天守閣內部是否開放依官方公告，冬天戶外不要停留太久。</p></div></div>
-<div class="event"><div class="time">11:15–12:30</div><div><b>大須觀音＋大須商店街午餐</b><p>搭地鐵前往大須觀音附近，約 20–30 分鐘。可吃天婦羅飯糰、披薩、烏龍麵等孩子較容易接受的食物；街道熱鬧，推車在人多時可能需要慢慢走。</p></div></div>
-<div class="event"><div class="time">12:30–14:00</div><div><b>回龜島住宿午休</b><p>保留午睡時間，搭地鐵約 20–30 分鐘；若孩子在推車睡著，也可視情況直接去下一站，但不建議硬撐。</p></div></div>
-<div class="event"><div class="time">14:00–15:15</div><div><b>榮商圈／地下街／Blue Bottle Coffee</b><p>搭地鐵東山線從龜島到榮，車程約 10 分鐘，另加步行。以室內逛街、喝咖啡和買伴手禮為主，天冷時較舒服。</p></div></div>
-<div class="event"><div class="time">15:15–16:00</div><div><b>三輪神社（兔子御朱印，若有開放）或彈性購物</b><p>神社御朱印與授與所時間可能受年初參拜影響，先確認公告；如果交通不順，建議直接留在榮商圈，不要為了趕神社而壓縮晚餐。</p></div></div>
-<div class="event"><div class="time">16:00–17:00</div><div><b>熱田神宮（可選）</b><p>若孩子精神好再前往；從榮一帶搭地鐵約 25–35 分鐘，另加步行。元旦後初詣人潮仍可能很多，推車與人流要特別留意。若累了可取消，回名古屋站附近吃飯更輕鬆。</p></div></div>
-<div class="event"><div class="time">17:30</div><div><b>晚餐：飛驒牛燒肉 伏見屋（預計）或親子友善備案</b><p>請確認正式店名、分店、是否接受幼兒、兒童椅、訂位與年末年始營業。若沒有合適座位，改吃名古屋站的家庭餐廳、烏龍麵或味噌豬排較保險。</p></div></div>
-</div></div>
-<div class="day"><div class="dayhead"><h3>1/3（日）｜CI151 回台灣</h3><span class="tag">回程日</span></div><div class="daybody">
-<div class="event"><div class="time">06:45–07:00</div><div><b>從龜島站住宿出發</b><p>若 CI151 起飛時間約 09:50，建議預留國際線報到與安檢時間；優先搭名鐵特急／機場快線，先查當日首班與轉乘。</p></div></div>
-<div class="event"><div class="time">09:50</div><div><b>名古屋中部國際機場起飛</b><p>CI151；時間以機票為準。若航空公司通知時間不同，請依訂位紀錄重排。</p></div></div>
-</div></div>
-</section>
-<section class="section" id="weather"><h2>冬季氣候與穿搭</h2>
-<div class="grid">
-<div class="card"><span class="tag">氣候概況</span><h3>約 0–10°C，早晚更冷</h3><p>名古屋 12 月月平均氣溫約 7°C，1 月約 5°C。這是氣候常態，不是出發當週預報。</p><p class="muted">出發前 5–7 天再查逐日預報與降雨、風速。</p></div>
-<div class="card"><span class="tag">大人穿搭</span><h3>洋蔥式三層</h3><p>發熱衣／薄毛衣＋保暖中層＋羽絨外套或防風外套；長褲、厚襪、好走防滑鞋。戶外久待可加圍巾、手套。</p></div>
-<div class="card"><span class="tag">幼兒穿搭</span><h3>保暖但方便調整</h3><p>內層保暖衣、上衣、外套；推車毯、帽子、手套、替換襪子。進百貨或餐廳時適時脫外套，避免流汗後吹風。</p></div>
-<div class="card"><span class="tag">樂園／海港</span><h3>防風最重要</h3><p>樂高樂園、港區與公園戶外風感較強。帶輕便雨具、推車防風罩（確認透氣）、暖暖包放大人衣袋，勿直接貼幼兒皮膚。</p></div>
-</div>
-</section>
-<section class="section" id="transport"><h2>移動距離與計程車費估算</h2>
-<p class="muted">以下為規劃用粗估，依上車點、路況、夜間加成、塞車、行李與實際路線會有差異；不是即時叫車報價。日間一般計程車以約 ¥500–¥700 起跳、之後按里程／時間累計作為粗略估算。</p>
-<div class="tablewrap"><table><thead><tr><th>路線／行程</th><th>地鐵／火車時間（單程）</th><th>計程車時間（單程）</th><th>計程車費粗估</th></tr></thead><tbody>
-<tr><td>中部機場 → 機場島飯店</td><td>步行約 5–15 分鐘（依飯店位置）</td><td>通常不需要</td><td class="money">—</td></tr>
-<tr><td>機場 → 常滑站</td><td>名鐵約 5 分鐘，另加候車與步行</td><td>約 10–15 分鐘</td><td class="money">¥2,000–¥3,500</td></tr>
-<tr><td>機場 → 名古屋站</td><td>名鐵 μ-SKY 約 28–35 分鐘；一般列車約 40–50 分鐘</td><td>約 50–70 分鐘，視交通</td><td class="money">¥15,000–¥22,000＋高速費</td></tr>
-<tr><td>名古屋站 → 龜島站住宿</td><td>地鐵東山線 1 站約 2 分鐘，含走路約 10–15 分鐘</td><td>約 5–10 分鐘</td><td class="money">¥1,000–¥1,800</td></tr>
-<tr><td>名古屋站 → 樂高樂園（金城埠頭）</td><td>青波線約 24 分鐘；加步行／候車約 35–45 分鐘</td><td>約 25–40 分鐘</td><td class="money">¥8,000–¥11,000＋可能高速費</td></tr>
-<tr><td>龜島住宿 → 名古屋港水族館</td><td>地鐵約 35–50 分鐘，含轉乘與步行約 45–60 分鐘</td><td>約 20–35 分鐘</td><td class="money">¥5,000–¥7,500</td></tr>
-<tr><td>水族館 → LaLaport 名古屋港區</td><td>地鐵／步行轉乘約 15–25 分鐘（依目的入口）</td><td>約 10–20 分鐘</td><td class="money">¥1,500–¥3,000</td></tr>
-<tr><td>龜島住宿 → 名古屋城</td><td>地鐵約 15–25 分鐘，含步行約 20–30 分鐘</td><td>約 10–20 分鐘</td><td class="money">¥2,000–¥3,500</td></tr>
-<tr><td>名古屋城 → 大須觀音／商店街</td><td>地鐵約 15–25 分鐘，含步行約 20–30 分鐘</td><td>約 10–20 分鐘</td><td class="money">¥2,000–¥3,500</td></tr>
-<tr><td>龜島住宿 → 榮</td><td>東山線約 10 分鐘，含步行約 15–20 分鐘</td><td>約 10–15 分鐘</td><td class="money">¥2,000–¥3,000</td></tr>
-<tr><td>榮 → 熱田神宮</td><td>地鐵約 25–35 分鐘，含步行約 35–45 分鐘</td><td>約 20–30 分鐘</td><td class="money">¥4,000–¥6,000</td></tr>
-<tr><td>龜島住宿 → 中部機場</td><td>地鐵到名古屋站＋名鐵，總計約 45–65 分鐘，另留轉乘緩衝</td><td>約 50–70 分鐘</td><td class="money">¥15,000–¥22,000＋高速費</td></tr>
-</tbody></table></div>
-<div class="notice"><b>時間怎麼看：</b>表格的火車／地鐵時間是車上時間或含步行的規劃估算，實際請以出發站、住宿門牌及當日班表查路線。計程車時間與費用會受塞車、夜間加成、路線及高速費影響；12/31 樂園與 1/1 水族館周邊可能有假日人潮。</div>
-</section>
-<section class="section" id="food"><h2>餐廳與吃飯建議</h2>
-<div class="grid">
-<div class="card"><span class="tag">12/30 抵達晚餐・親子備案</span><h3>中部機場航廈外帶／Royal Host</h3><p>帶 2 歲多幼兒、20:50 才落地，最穩妥是入境後買飯糰、三明治、麵包或便當帶回機場飯店，避免趕最後點餐。若提早完成入境，可查看 T1 4F Royal Host 家庭餐廳，但通常約 21:00 打烊，不能保證趕得上。</p><p class="muted">推薦原因：不必再搭車，食物選擇容易配合孩子。</p><a href="https://www.google.com/maps/search/?api=1&query=Royal+Host+Centrair">Google 地圖：Royal Host</a> · <a href="https://www.centrair.jp/">機場店家資訊</a></div>
-<div class="card"><span class="tag">早餐／咖啡</span><h3>Tsubame Bread & Milk</h3><p>名古屋站周邊分店，適合安排吐司、麵包、飲品的早餐。帶幼兒建議避開尖峰，先查 1/2 是否照常營業。</p><p class="muted">適合：早餐、簡單休息</p><a href="https://www.google.com/maps/search/?api=1&query=Tsubame+Bread+Milk+Meieki">Google 地圖</a></div>
-<div class="card"><span class="tag">名古屋特色</span><h3>矢場とん／味噌豬排</h3><p>名古屋代表性味噌豬排，口味濃、份量足；可點白飯與豬排讓孩子分食。名古屋站周邊分店最方便，跨年期間留意排隊。</p><p class="muted">適合：午餐或晚餐</p><a href="https://www.google.com/maps/search/?api=1&query=Yabaton+Nagoya+Station">Google 地圖</a></div>
-<div class="card"><span class="tag">名古屋特色</span><h3>Maruya Honten（鰻魚飯）</h3><p>名古屋站「うまいもん通り」一帶的鰻魚飯選項。價格較高，適合想吃名古屋名物的一餐；幼兒可先確認座位與兒童餐具。</p><p class="muted">適合：晚餐／旅行特色餐</p><a href="https://www.google.com/maps/search/?api=1&query=Maruya+Honten+JR+Nagoya+Station">Google 地圖</a></div>
-<div class="card"><span class="tag">大須商店街</span><h3>天婦羅飯糰 千壽</h3><p>適合逛街時買飯糰、快速補充體力；外帶方便，但店家營業時間與元旦營業狀況需先確認。</p><p class="muted">適合：小吃／簡餐</p><a href="https://www.google.com/maps/search/?api=1&query=Tenmusu+Senju+Osu+Nagoya">Google 地圖</a></div>
-<div class="card"><span class="tag">大須商店街</span><h3>Solo Pizza／Cesari Pizza</h3><p>披薩是幼兒較容易接受的備案，適合不想吃太多日式料理時選擇。若排隊太長，商店街也有其他小吃可替代。</p><p class="muted">適合：午餐、家庭簡餐</p><a href="https://www.google.com/maps/search/?api=1&query=Solo+Pizza+Osu+Nagoya">Google 地圖</a></div>
-<div class="card"><span class="tag">水族館日</span><h3>港區簡單用餐</h3><p>水族館日建議以館內或周邊商場餐廳為主，節省移動。若孩子需要午睡，不要為了特定餐廳再搭車。</p><p class="muted">適合：親子午餐</p><a href="https://www.google.com/maps/search/?api=1&query=restaurants+near+Port+of+Nagoya+Public+Aquarium">搜尋附近餐廳</a></div>
-</div>
-<p class="muted">餐廳營業時間、菜單、兒童椅與訂位規則可能因年末年始調整；本頁餐廳為候選清單，請出發前逐店確認。</p>
-</section>
-<section class="section" id="check"><h2>出發前確認清單</h2>
-<div class="card">
-<label><input type="checkbox"> 確認 CI150、CI151 電子機票上的起降時間與航廈</label><br>
-<label><input type="checkbox"> 確認 12/31 樂高樂園營業時間、入園票與最晚離園時間</label><br>
 
-<label><input type="checkbox"> 確認 12/30 機場飯店入住、晚到入住與早餐安排</label><br>
-<label><input type="checkbox"> 確認 12/31 名古屋站行李寄放與樂高樂園營業時間</label><br>
-<label><input type="checkbox"> 查出發前 5–7 天名古屋天氣與風速</label><br>
-<label><input type="checkbox"> 確認跨年／元旦餐廳營業、訂位及兒童座椅</label><br>
-<label><input type="checkbox"> 查 1/3 名鐵首班車與 CI151 報到截止時間</label>
-</div>
-</section>
-<section class="section"><h2>參考來源</h2><div class="card small">
-<p>• 氣候常態：<a href="https://www.data.jma.go.jp/tcc/tcc/products/climate/climatview/">日本氣象廳／ClimatView</a></p>
-<p>• 航班時刻參考：<a href="https://info.flightmapper.net/flight/China_Airlines_CI_150">CI150</a>、<a href="https://info.flightmapper.net/flight/China_Airlines_CI_151">CI151</a>；最終以航空公司訂位資料為準。</p>
-<p>• <a href="https://www.legoland.jp/">LEGOLAND Japan 官方網站</a>、<a href="https://www.nagoyaaqua.jp/">名古屋港水族館官方網站</a></p>
-<p>• 車程、車資為行程規劃粗估，非即時路線／叫車報價；遇塞車、深夜加成、高速費或跨年交通管制時可能增加。</p>
-</div></section>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#home" aria-label="回到首頁">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="9" cy="10" r="6" fill="#D9A574" stroke="#3E3A39" stroke-width="2.5"/><circle cx="31" cy="10" r="6" fill="#D9A574" stroke="#3E3A39" stroke-width="2.5"/><circle cx="20" cy="22" r="14" fill="#D9A574" stroke="#3E3A39" stroke-width="2.5"/><ellipse cx="20" cy="27" rx="7" ry="5" fill="#FFF1DD" stroke="#3E3A39" stroke-width="2"/><circle cx="15" cy="20" r="1.8" fill="#3E3A39"/><circle cx="25" cy="20" r="1.8" fill="#3E3A39"/><ellipse cx="20" cy="25.5" rx="2.4" ry="1.7" fill="#3E3A39"/></svg>
+      名古屋跨年
+    </a>
+    <nav class="nav" aria-label="頁面選單">
+      <a href="#flight">航班</a><a href="#plan">行程</a><a href="#ai" id="navAi" hidden>問 AI</a><a href="#gacha">扭蛋</a><a href="#food">美食</a><a href="#stay">住宿</a><a href="#prep">出發前</a><a href="#pack">行李</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-art" id="heroArt"></div>
+    <h1>名古屋跨年小旅行</h1>
+    <p class="dates">2026/12/30（三）到 2027/1/3（日）</p>
+    <div class="ticket" role="status" aria-live="polite">
+      <div class="l"><small>CI150 桃園 17:15 起飛</small><div id="cdText">距離出發還有</div></div>
+      <div class="r"><span class="big" id="cdNum">--</span><small id="cdUnit">天</small></div>
+    </div>
+    <div id="syncWrap"><span class="sync"><i></i><span>行程存在這支手機</span></span></div>
+  </section>
+
+  <section id="flight">
+    <h2><span class="dot" style="background:var(--mizu)"></span>航班</h2>
+    <details class="fold">
+      <summary><div class="sum"><div><span class="pill" style="background:var(--mizu)">去程</span> 12/30 CI150 17:15 起飛</div><div><span class="pill" style="background:var(--waka)">回程</span> 1/3 CI151 09:50 起飛</div></div><span class="more">詳細</span></summary>
+      <div class="fold-body">
+    <div class="flights" id="flights"></div>
+    <div style="font-size:14px;color:var(--ink-soft);margin-top:10px">中華航空，經濟艙，來回直飛</div>
+      </div>
+    </details>
+    <details class="fold" id="musky">
+      <summary><div class="sum"><div>機場快線 μSKY</div><small>怎麼買票、怎麼搭車</small></div><span class="more">展開</span></summary>
+      <div class="fold-body">
+      <p style="margin:0 0 10px;font-size:14px">名鐵的全車對號座特急，中部機場到名鐵名古屋站約 28 分。上車要有兩張票：<b style="font-weight:400;background:var(--yama-soft);padding:0 4px;border-radius:4px">乘車券（基本車資）＋ μ チケット（座位券 450 日圓）</b>。兩張加起來大人約 1,430 日圓。</p>
+      <div class="steps">
+        <div class="step"><span class="n">1</span><div><b>買乘車券</b><small>直接刷 Suica / ICOCA 就算付了車資；也可以先在 Klook 買 QR code 車票。6–11 歲小孩車資半價。</small></div></div>
+        <div class="step"><span class="n">2</span><div><b>買 μ チケット（劃位）</b><small>不分大人小孩一個座位 450 日圓。小孩要坐自己的位子就要買一張，坐大人腿上不用。</small></div></div>
+        <div class="step"><span class="n">3</span><div><b>進站</b><small>機場站：售票處在剪票口左邊，進站後往右前方走。名古屋站：依月台上的「中部国際空港」和 μSKY 標示排隊。</small></div></div>
+        <div class="step"><span class="n">4</span><div><b>上車對號入座</b><small>機場出發在 1 號月台；月台門上的螢幕會顯示車廂位置。大件行李放車廂行李架。</small></div></div>
+      </div>
+      <div class="group-t" style="margin-top:14px"><span class="pill">μ チケット三種買法</span></div>
+      <ul style="margin:6px 0 0;padding-left:20px;font-size:14px">
+        <li><b style="font-weight:400">網路預約</b>：名鐵官網「特別車チケットレスサービス」，可以先選班次和座位，最推薦。往返機場不適用 300 日圓的離峰優惠。</li>
+        <li><b style="font-weight:400">車站自動售票機</b>：機場站剪票口前的觸控售票機，選「只買 μ チケット」或「車票＋μ チケット」。</li>
+        <li><b style="font-weight:400">車站窗口</b>：名鐵名古屋站服務中心或有站務員的窗口。</li>
+      </ul>
+      <div class="note">已訂好的座位（3 位，座位券已付）<br>
+        ・12/31（四）中部國際機場 12:47 → 名鐵名古屋 13:25，1 號車廂 1A、2A、2B<br>
+        ・1/3（日）名鐵名古屋 06:29 → 中部國際機場 07:03，6 號車廂 11C、11D、12D<br>
+        上車前還是要刷 IC 卡付乘車券。購票號在名鐵「特別車無實體票服務」的購票記錄裡，每張還能變更 2 次。</div>
+      <div style="margin-top:10px"><a class="btn small mizu" href="https://www.meitetsu.co.jp/train/ticket_fare/mu/mu_ticket/index.html" target="_blank" rel="noopener">名鐵官網 μ チケット說明</a></div>
+      </div>
+    </details>
+  </section>
+
+  <section id="plan">
+    <h2><span class="dot" style="background:var(--coral)"></span>每日行程</h2>
+    <p class="sub">點日期切換。打開「編輯行程」可以新增、修改、調整順序，同行的人會同步看到。</p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div id="dayWrap">
+      <div class="scene" id="scene"></div>
+      <div class="dayhead">
+        <h3 id="dayTitle"></h3>
+        <div style="display:flex;gap:6px">
+          <button class="btn small" id="editBtn" type="button" aria-pressed="false">編輯行程</button>
+        </div>
+      </div>
+      <ul class="tl" id="timeline"></ul>
+      <div id="addWrap"></div>
+    </div>
+  </section>
+
+  <section id="ai" hidden>
+    <h2><span class="dot" style="background:var(--waka)"></span>問 AI 意見</h2>
+    <p class="sub">AI 會看著目前的行程回答，例如行程會不會太趕、下雨怎麼辦、附近吃什麼。</p>
+    <div class="card">
+      <div class="ai-ctx">參考的行程<select id="aiScope"><option value="day">目前選的那天</option><option value="all">全部五天</option></select><button class="btn small" type="button" id="aiClear">清空對話</button></div>
+      <div class="chips" id="aiChips"></div>
+      <div class="chat" id="chat" aria-live="polite"></div>
+      <div class="ask">
+        <textarea id="aiInput" rows="2" maxlength="500" placeholder="想問什麼？例如：12/31 帶小孩這樣排會不會太累？"></textarea>
+        <button class="btn yellow" type="button" id="aiSend">送出</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="gacha">
+    <h2><span class="dot" style="background:var(--coral)"></span>扭蛋機</h2>
+    <p class="sub">照行程排好的順路扭蛋點。</p>
+    <div class="food" id="gachaList"></div>
+  </section>
+
+  <section id="food">
+    <h2><span class="dot" style="background:var(--yama)"></span>推薦美食</h2>
+    <p class="sub">名古屋名物為主，挑了離行程近、帶小孩也方便的店。</p>
+    <div class="food" id="foodList"></div>
+    <div class="note">12/31 到 1/3 是日本新年假期，不少店會休息或縮短營業。出發前一週在 Google Maps 上再確認一次營業時間。</div>
+  </section>
+
+  <section id="stay">
+    <h2><span class="dot" style="background:var(--waka)"></span>住宿與待辦</h2>
+    <div class="stays" id="stays"></div>
+    <div class="card" style="margin-top:14px">
+      <div class="progress"><span>待辦事項</span><div class="bar"><i id="bar-todo"></i></div><span id="cnt-todo"></span></div>
+      <ul class="list" id="list-todo"></ul>
+    </div>
+  </section>
+
+  <section id="prep">
+    <h2><span class="dot" style="background:var(--mizu)"></span>出發前清單</h2>
+    <div class="card">
+      <div class="progress"><span>完成度</span><div class="bar"><i id="bar-prep"></i></div><span id="cnt-prep"></span></div>
+      <ul class="list" id="list-prep"></ul>
+    </div>
+  </section>
+
+  <section id="pack">
+    <h2><span class="dot" style="background:var(--coral)"></span>行李清單</h2>
+    <p class="sub">名古屋年底白天約 8–10°C，早晚接近 0°C，洋蔥式穿法最方便。</p>
+    <div class="card">
+      <div class="progress"><span>已裝箱</span><div class="bar"><i id="bar-pack"></i></div><span id="cnt-pack"></span></div>
+      <div id="list-pack"></div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap">為方便手機查看而製作的旅行行程頁。日期、營業時間與班表請於出發前再次確認。</div></footer>
-</body></html>
+
+<footer>
+  <div id="footArt"></div>
+  栗子熊祝大家新年快樂，旅途平安
+</footer>
+
+<div class="sheet-bg" id="sheetBg"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <h3 id="sheetTitle">編輯行程</h3>
+  <div class="two">
+    <label class="field">時間<input id="fTime" type="time"></label>
+    <label class="field">交通方式<select id="fTag"></select></label>
+  </div>
+  <label class="field">行程名稱<input id="fTitle" type="text" maxlength="60" placeholder="例如：名古屋城"></label>
+  <label class="field">地點（用來開 Google 地圖路線，可留空）<input id="fPlace" type="text" maxlength="80" placeholder="例如：名古屋城"></label>
+  <label class="field">從上一站過來要多久（例如：步行 10 分、名鐵 28 分）<input id="fGo" type="text" maxlength="40" placeholder="可留空"></label>
+  <label class="field">備註<textarea id="fMemo" maxlength="200" placeholder="例如：苡澄午睡時間"></textarea></label>
+  <label class="check-inline"><input id="fMust" type="checkbox"> 標成「必去」</label>
+  <div class="acts">
+    <button class="btn" type="button" id="cancelBtn">取消</button>
+    <button class="btn yellow" type="button" id="saveBtn">儲存</button>
+  </div>
+</div>
+<div class="sheet" id="passSheet" role="dialog" aria-modal="true" aria-labelledby="passTitle">
+  <h3 id="passTitle">開啟共同編輯</h3>
+  <p style="margin:0 0 10px;font-size:14px;color:var(--ink-soft)">輸入同行密碼後，大家改的行程、打的勾都會同步，也能用「問 AI」。這支手機會記住密碼。</p>
+  <label class="field">同行密碼<input id="fPass" type="password" autocomplete="off"></label>
+  <div class="acts">
+    <button class="btn" type="button" id="passCancel">取消</button>
+    <button class="btn yellow" type="button" id="passSave">連線</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+"use strict";
+
+/* ===== 設定 =====
+   共同編輯和「問 AI」：把 Google Apps Script 部署後的網址貼在下面（說明在 README.md）。
+   留空的話，行程和打勾只會存在各自的手機裡。 */
+const CONFIG = {
+  SYNC_URL: ""
+};
+
+/* ---------- data ---------- */
+const TAGS = {
+  "飛機":"#A8D3E6","名鐵":"#F2A497","地鐵":"#F6D27A","あおなみ線":"#B9DAA5",
+  "JR":"#E2F1F7","走路":"#FFF1DD","計程車":"#FDF1CF","搭車":"#E7F2DF","—":"#FFFCF6"
+};
+const it = (time,title,o={}) => ({id:"i"+Math.random().toString(36).slice(2,9),time,title,place:o.place||"",memo:o.memo||"",tag:o.tag||"—",must:!!o.must,go:o.go||""});
+
+const DEFAULT_DAYS = [
+  {id:"d0",date:"12/30",wd:"三",title:"出發，飛往名古屋",items:[
+    it("15:15","抵達桃園機場第二航廈",{place:"桃園國際機場第二航廈",memo:""}),
+    it("17:15","CI150 起飛",{tag:"飛機",must:true,memo:"桃園 T2 到中部國際機場 T1，約 2 小時 35 分"}),
+    it("20:50","抵達中部國際機場",{place:"中部国際空港",memo:"入境後跟著飯店指標走"}),
+    it("21:30","入住康福特酒店",{tag:"走路",place:"コンフォートホテル中部国際空港",memo:"就在機場旁邊，走路就到"})
+  ]},
+  {id:"d1",date:"12/31",wd:"四",title:"常滑招財貓，樂高樂園跨年",items:[
+    it("08:00","早餐"),
+    it("08:45","退房，行李寄飯店前台",{memo:"10:00 前退房；不能寄就用機場置物櫃"}),
+    it("09:00","搭名鐵到常滑站",{tag:"名鐵",place:"常滑駅",memo:"中部國際機場站坐一站約 5 分，普通車就好，刷 IC 卡，不用買 μ チケット"}),
+    it("09:15","常滑招財貓通、陶藝散步道",{tag:"走路",must:true,place:"とこなめ招き猫通り",memo:"車站走 5 分鐘；小店多半 10:00 才開，12/31 可能有店休"}),
+    it("10:15","常滑牛乳",{memo:"散步途中順路喝一瓶"}),
+    it("10:45","搭名鐵回中部機場",{tag:"名鐵",place:"中部国際空港駅"}),
+    it("11:00","機場吃午餐（4 樓 Sky Town）",{tag:"走路",place:"中部国際空港 スカイタウン",memo:"まるは食堂：大炸蝦定食，小孩最愛｜まるや本店：鰻魚飯三吃｜Royal Host：蛋包飯、漢堡排，最保險"}),
+    it("11:50","買蝦餅伴手禮",{tag:"走路",memo:"機場伴手禮店買，不用再繞去別處"}),
+    it("12:10","回飯店拿行李",{tag:"走路",go:"步行約 5 分"}),
+    it("12:30","進站，到 1 號月台等車",{tag:"走路",place:"中部国際空港駅",go:"步行約 5 分到車站",memo:"先刷 IC 卡進站（這是乘車券）；月台門上的螢幕會顯示 1 號車廂的位置"}),
+    it("12:47","搭 μSKY 往名古屋",{tag:"名鐵",must:true,place:"中部国際空港駅",memo:"已劃位：1 號車廂 1A、2A、2B（3 位），13:25 到名鐵名古屋。購票號在名鐵「購票記錄」，被查票時出示"}),
+    it("13:25","抵達名鐵名古屋站",{tag:"名鐵",place:"名鉄名古屋駅",go:"μSKY 38 分",memo:"苡澄在車上睡最好"}),
+    it("13:45","走到新幹線口飯店寄行李",{tag:"走路",place:"R&Bホテル名古屋新幹線口",go:"步行 10–15 分",memo:"先寄前台，晚上再回來入住。名鐵站在車站東側，飯店在西側"}),
+    it("14:15","搭あおなみ線到金城埠頭",{tag:"あおなみ線",place:"金城ふ頭駅",go:"步行約 5 分到あおなみ線月台",memo:"月台在太閤通口這側，離飯店近。普通車 24 分，單程 360 日圓（小孩 180），刷 IC 卡；金城ふ頭站走到樂園約 10 分"}),
+    it("14:45","Maker's Pier",{tag:"走路",place:"メイカーズピア",memo:"有苡澄喜歡的森林家族；原本的咖啡時間改到這裡，想休息就在這裡喝杯咖啡"}),
+    it("15:15","樂高樂園",{tag:"走路",must:true,place:"レゴランド・ジャパン",memo:"門票先線上買；先確認 12/31 營業到幾點"}),
+    it("17:30","樂園裡吃點心",{memo:"樂高薯條（Oasis Snacks，600 日圓起）、海盜蘋果薯條配冰淇淋、熱狗，都能邊走邊吃"}),
+    it("18:00","樂高樂園跨年活動",{memo:"視情況，看小孩體力"}),
+    it("18:45","搭あおなみ線回名古屋站",{tag:"あおなみ線",place:"名古屋駅",memo:"金城ふ頭是起站，一定有位子坐；想多待就把後面時間一起往後挪"}),
+    it("19:15","晚餐：外帶 Gaburi 炸雞",{tag:"走路",place:"がブリチキン 名古屋駅",memo:"帶回飯店吃。想坐著吃：ESCA 地下街的矢場とん（味噌豬排）、山本屋本店（味噌烏龍麵）。12/31 很多店會提早關門，先確認"}),
+    it("19:30","入住飯店",{tag:"走路",place:"R&Bホテル名古屋新幹線口"})
+  ]},
+  {id:"d2",date:"1/1",wd:"五",title:"元旦，水族館和 LaLaport",items:[
+    it("09:00","出發名古屋港水族館",{tag:"地鐵",place:"名古屋港水族館",memo:"飯店出發：走地面到太閤通口約 5–7 分，從 JR 大廳進站；JR 或名鐵到金山，轉地鐵名港線到名古屋港站，約 35 分"}),
+    it("09:40","入館",{tag:"走路",memo:"元旦人潮很多，開館就到。當天全部場次：海豚 10:30、12:30、14:30、16:00｜虎鯨 11:30、13:30、15:30｜沙丁魚龍捲風 12:30、14:30、16:00｜企鵝餵食 12:30、16:00｜海龜餵食 13:30｜潛水員解說 14:30"}),
+    it("10:15","黑潮大水槽餵食",{memo:"南館 2 樓，10 分鐘，飼育員邊餵邊解說"}),
+    it("10:30","海豚表演",{must:true,memo:"北館 3 樓大看台，20 分鐘。提早 15 分鐘去占位；下一場 12:30"}),
+    it("11:30","虎鯨公開訓練",{must:true,memo:"同一個大看台，15 分鐘，看完海豚不用換位子"}),
+    it("11:50","午餐",{memo:"館內吃，提早吃避開人潮"}),
+    it("12:30","企鵝餵食",{must:true,memo:"南館 3 樓企鵝水槽，10 分鐘。同時段南館 2 樓有沙丁魚龍捲風（5 分鐘），二選一"}),
+    it("13:00","LaLaport 名古屋港 AQULS",{tag:"計程車",place:"ららぽーと名古屋みなとアクルス",memo:"看苡澄能不能睡；元旦福袋人潮多。扭蛋：館內有「ガシャポンのデパート」超大型扭蛋專賣店"}),
+    it("17:00","回名古屋",{tag:"地鐵",place:"名古屋駅",memo:"回飯店：從太閤通口出來，走地面約 5–7 分"}),
+    it("17:40","Yodobashi 名鐵名古屋店",{tag:"走路",place:"ヨドバシカメラ マルチメディア名鉄名古屋店",go:"步行約 5 分",memo:"2026/9 新開幕，名鐵名古屋站直結，B1–4F。元旦營業時間出發前上官網確認；1/1 沒開的話，1/3 以外的晚上都可以補"}),
+    it("18:45","晚餐：タワーズプラザ／ゲートタワー餐廳街",{place:"JRセントラルタワーズ タワーズプラザ",go:"步行約 5 分",memo:"ESCA 元旦公休，改到車站直結的兩棟大樓 12–13 樓餐廳街：整層全年無休，11:00–23:00，但個別店家元旦可能休息，出發前上官網確認"})
+  ]},
+  {id:"d3",date:"1/2",wd:"六",title:"名古屋城、大須、榮",items:[
+    it("08:30","早餐：Tsubame Bread、客美多或星乃",{place:"コメダ珈琲店 名古屋駅",memo:"三選一"}),
+    it("09:30","出發名古屋城",{tag:"地鐵",place:"名古屋城",memo:"飯店出發：走地面到太閤通口約 5–7 分，從 JR 大廳進站；東山線到榮轉名城線，約 20 分；計程車約 15 分"}),
+    it("09:50","名古屋城",{tag:"走路",must:true,place:"名古屋城",memo:"年底休館，1/2 起開放；伴手禮在旁邊的金鯱橫丁買"}),
+    it("11:30","前往大須",{tag:"地鐵",place:"上前津駅",memo:"名城線到上前津站，約 15 分"}),
+    it("11:45","大須商店街吃午餐",{tag:"走路",place:"大須商店街",memo:"千壽天むす、小吃邊走邊吃。扭蛋：#C-pla 大須2號店（上前津站 9 號出口 1 分）、ガチャステ大須店"}),
+    it("12:30","大須觀音、三輪神社兔子御守",{tag:"走路",must:true,place:"三輪神社 名古屋市中区大須",memo:"三輪神社就在商店街裡；新年參拜人多，推車不好走可帶背巾"}),
+    it("13:15","回住宿午休",{tag:"地鐵",place:"R&Bホテル名古屋新幹線口",memo:"回飯店：從太閤通口出來，走地面約 5–7 分。苡澄沒睡的話，直接從大須走 15 分到榮"}),
+    it("15:30","榮：藍瓶咖啡、地下街、逛街",{tag:"地鐵",place:"栄駅 名古屋",memo:"午睡起來再去；飯店出發：走地面到太閤通口約 5–7 分，從 JR 大廳進站；東山線到榮站。扭蛋：#C-pla サカエチカ店（栄站 7 號出口）、Oasis 21「ガチャガチャの森」"}),
+    it("16:15","唐吉訶德 榮本店",{tag:"走路",place:"ドン・キホーテ 栄本店",go:"步行約 5 分",memo:"24 小時營業，栄站 1 號出口旁。同棟 B1 是「ガシャポンのデパート」扭蛋專賣（約 450 台，10:00–23:00）"}),
+    it("","（備選）熱田神宮",{tag:"名鐵",place:"熱田神宮",memo:"建議這次跳過：1/2 是新年參拜人潮高峰，帶小孩排隊很累"}),
+    it("17:10","出發去伏見屋",{tag:"地鐵",place:"飛騨牛 焼肉 伏見屋 名古屋",memo:"預留 20 分交通"}),
+    it("17:30","飛驒牛燒肉 伏見屋",{must:true,place:"飛騨牛 焼肉 伏見屋 名古屋",memo:"小孩友善，可訂位，記得先訂"})
+  ]},
+  {id:"d4",date:"1/3",wd:"日",title:"回家",items:[
+    it("06:00","退房",{place:"R&Bホテル名古屋新幹線口",memo:"走地面穿過 JR 大廳到名鐵站。早餐到機場再吃：T1 4 樓客美多 7:00 開門"}),
+    it("06:15","到名鐵名古屋站，刷 IC 卡進站",{tag:"走路",place:"名鉄名古屋駅",go:"帶行李步行 10–15 分",memo:"依月台「中部国際空港」和 μSKY 標示排隊，找 6 號車廂"}),
+    it("06:29","搭 μSKY 往機場",{tag:"名鐵",must:true,place:"中部国際空港駅",memo:"已劃位：6 號車廂 11C、11D、12D（3 位），07:03 到中部國際機場。購票號在名鐵「購票記錄」"}),
+    it("07:03","抵達中部國際機場",{tag:"名鐵",place:"中部国際空港",go:"μSKY 34 分"}),
+    it("07:15","中部國際機場 T1 報到",{go:"步行約 5 分",memo:"起飛前 2.5 小時到，時間很充裕；報到完上 4 樓吃早餐"}),
+    it("09:50","CI151 起飛",{tag:"飛機",must:true}),
+    it("12:15","抵達桃園第二航廈")
+  ]}
+];
+
+/* travel time between stops: key = item title */
+const GO = {
+  d0:{"抵達中部國際機場":"飛行 2 小時 35 分","入住康福特酒店":"步行約 5 分"},
+  d1:{"搭名鐵到常滑站":"步行 5 分到中部國際機場站","常滑招財貓通、陶藝散步道":"名鐵 5 分，出站步行 5 分","搭名鐵回中部機場":"步行約 10 分回常滑站","機場吃午餐（4 樓 Sky Town）":"名鐵 5 分，出站步行 5 分","回飯店拿行李":"步行約 5 分","走到新幹線口飯店寄行李":"μSKY 28 分，出站步行 10–15 分","搭あおなみ線到金城埠頭":"步行約 5 分到あおなみ線月台","Maker's Pier":"あおなみ線 24 分，出站步行 3 分","樂高樂園":"步行約 5 分","搭あおなみ線回名古屋站":"步行約 10 分到金城ふ頭站","晚餐：外帶 Gaburi 炸雞":"あおなみ線 24 分，出站步行 5 分","入住飯店":"步行約 5 分"},
+  d2:{"入館":"電車約 30 分，出站步行 5 分","海豚表演":"南館走到北館約 5 分","企鵝餵食":"走到南館 3 樓約 5 分","LaLaport 名古屋港 AQULS":"計程車約 10 分","回名古屋":"步行約 4 分到港區役所站","晚餐":"地鐵約 30 分"},
+  d3:{"名古屋城":"地鐵約 20 分，出站步行 5 分","前往大須":"步行約 5 分到名古屋城站","大須商店街吃午餐":"名城線 15 分，出站步行 5 分","大須觀音、三輪神社兔子御守":"步行約 5 分","回住宿午休":"地鐵約 20 分，出站步行 5 分","榮：藍瓶咖啡、地下街、逛街":"步行 10 分＋地鐵 5 分","飛驒牛燒肉 伏見屋":"交通約 20 分"},
+  d4:{"抵達桃園第二航廈":"飛行 3 小時 25 分"}
+};
+DEFAULT_DAYS.forEach(d=>d.items.forEach(x=>{ x.go = x.go || (GO[d.id]||{})[x.title] || ""; }));
+const ICON = {
+  walk:'<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="11" cy="3.5" r="2.2" fill="#3E3A39"/><path d="M10 7 L8 12 L5 18 M8 12 L12 14 L13 18 M10 7 L14 10 M10 7 L6 9" fill="none" stroke="#3E3A39" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  train:'<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><rect x="4" y="2" width="12" height="13" rx="3" fill="#F2A497" stroke="#3E3A39" stroke-width="1.8"/><rect x="6" y="4.5" width="8" height="4" rx="1" fill="#E2F1F7" stroke="#3E3A39" stroke-width="1.4"/><circle cx="7.5" cy="12" r="1" fill="#3E3A39"/><circle cx="12.5" cy="12" r="1" fill="#3E3A39"/><path d="M6 15 L4 18 M14 15 L16 18" stroke="#3E3A39" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  car:'<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 13 V10 L5 6 H15 L17 10 V13 Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="1.8" stroke-linejoin="round"/><circle cx="6.5" cy="14" r="2" fill="#3E3A39"/><circle cx="13.5" cy="14" r="2" fill="#3E3A39"/></svg>',
+  plane:'<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M2 11 L18 6 L17 9 L11 11 L13 17 L11 17 L8 12 L4 13 Z" fill="#A8D3E6" stroke="#3E3A39" stroke-width="1.6" stroke-linejoin="round"/></svg>'
+};
+function goHTML(t){
+  const k = /飛行/.test(t) ? "plane" : /計程車/.test(t) ? "car" : /^步行|^走到|南館走/.test(t) ? "walk" : "train";
+  return `<li class="go"><span></span><span></span><span class="gochip">${ICON[k]}${esc(t)}</span></li>`;
+}
+
+const GACHA = [
+  {n:"ガシャポンのデパート LaLaport 名古屋港 AQULS 店",d:"萬代官方的超大型扭蛋專賣，有東海限定款。1/1 下午逛 LaLaport 時順路。",q:"ガシャポンのデパート ららぽーと名古屋みなとアクルス店",tags:[["1/1","#FCE3DD"],["超大型","#FDF1CF"]]},
+  {n:"ガシャポンのデパート アピナ名古屋栄店",d:"唐吉訶德榮本店同一棟 B1，約 450 台，營業到 23:00。",q:"ガシャポンのデパート アピナ名古屋栄店",tags:[["1/2","#FCE3DD"],["營業到 23:00","#E7F2DF"]]},
+  {n:"#C-pla 名古屋サカエチカ店",d:"在榮的地下街裡，台數很多，下雨也不怕。サカエチカ 1/1 公休。",q:"C-pla 名古屋サカエチカ店",tags:[["1/2","#FCE3DD"],["地下街","#E2F1F7"]]},
+  {n:"ガチャガチャの森 Oasis 21 店",d:"Oasis 21 裡，栄站 9B 出口走 1 分鐘。",q:"ガチャガチャの森 オアシス21店",tags:[["1/2","#FCE3DD"],["榮","#E2F1F7"]]},
+  {n:"#C-pla 名古屋大須2號店、ガチャステ大須店",d:"大須商店街裡的兩家，上前津站 9 號出口附近，吃午餐時順路。",q:"C-pla 名古屋大須2号店",tags:[["1/2","#FCE3DD"],["大須","#E2F1F7"]]},
+  {n:"gashacoco ユニモール",d:"名古屋站地下街ユニモール 7 號出口旁，離飯店近，晚上回飯店前可以轉一下。",q:"gashacoco ユニモール",tags:[["每天","#FCE3DD"],["名古屋站","#E2F1F7"]]}
+];
+/* 換尿布：依地點自動顯示（不會被共同編輯蓋掉） */
+const BABY = [
+  [/中部国際空港|コンフォートホテル中部|中部國際機場|中部機場/, "第一航廈幾乎每間廁所旁都有個室哺乳室，附尿布台；機場商店買得到尿布"],
+  [/とこなめ|常滑/, "常滑散步道沒查到確定的尿布台，出發前在機場先換好"],
+  [/メイカーズピア|Maker/, "沒查到確定位置，可問服務台；入園後用樂高樂園的哺乳室最可靠"],
+  [/レゴランド|樂高/, "LEGO City 區 Brick House Burger 旁的哺乳室有尿布台，也買得到尿布、濕紙巾"],
+  [/金城ふ頭/, "地鐵和あおなみ線車站多半有無障礙廁所；樂高樂園裡的哺乳室最可靠"],
+  [/名古屋港水族館|水族館|海豚|虎鯨|企鵝|黑潮/, "館內有尿布台和哺乳室；調奶熱水只有北館有"],
+  [/ららぽーと|LaLaport/, "館內有尿布台和哺乳室，附調奶熱水；也可以租嬰兒車"],
+  [/名古屋城/, "城內位置沒查到；地鐵「名古屋城站」的無障礙廁所有嬰兒床可以換"],
+  [/上前津|大須|三輪神社/, "地鐵上前津站、大須觀音站的無障礙廁所都有嬰兒床"],
+  [/ドン・キホーテ|唐吉訶德/, "店內只確認有多功能廁所；要換尿布建議到栄站或サカエチカ"],
+  [/栄|榮|サカエ/, "サカエチカ地下街有哺乳室；栄站的無障礙廁所有嬰兒床"],
+  [/タワーズ/, "タワーズプラザ 12 樓有哺乳室和換尿布間"],
+  [/名古屋駅|エスカ|R&B|がブリ|ヨドバシ|名鉄|コメダ/, "地鐵名古屋站有哺乳室（附尿布台、流理台）；名古屋市地鐵每一站的無障礙廁所都有嬰兒床"]
+];
+function babyNote(x){ const t = (x.place||"")+" "+(x.title||""); const hit = BABY.find(b=>b[0].test(t)); return hit ? hit[1] : ""; }
+const BOTTLE = '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><rect x="6" y="7" width="8" height="11" rx="2.5" fill="#E2F1F7" stroke="#3E3A39" stroke-width="1.6"/><path d="M7 7 h6 l-1 -2 h-4 z" fill="#F2A497" stroke="#3E3A39" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 5 q1 -3 2 0" fill="#FFF1DD" stroke="#3E3A39" stroke-width="1.4"/><path d="M8 11 h2 M8 14 h2" stroke="#3E3A39" stroke-width="1.2"/></svg>';
+
+const FLIGHTS = [
+  {cls:"",label:"去程",date:"2026/12/30（三）",no:"CI150",dep:"17:15",from:"TPE",fromN:"桃園 第二航廈",arr:"20:50",to:"NGO",toN:"中部 第一航廈",dur:"2 小時 35 分",plane:"A330-300"},
+  {cls:"back",label:"回程",date:"2027/1/3（日）",no:"CI151",dep:"09:50",from:"NGO",fromN:"中部 第一航廈",arr:"12:15",to:"TPE",toN:"桃園 第二航廈",dur:"3 小時 25 分",plane:"A330-300"}
+];
+
+const FOOD = [
+  {n:"矢場とん 名古屋站 ESCA 店",d:"名古屋味噌豬排的代表，有兒童餐。",q:"矢場とん 名古屋駅エスカ店",tags:[["名古屋站","#E2F1F7"],["小孩 OK","#E7F2DF"]]},
+  {n:"鳥開總本家",d:"名古屋交趾雞親子丼，蛋很滑嫩，小朋友好入口。",q:"鳥開総本家 名古屋駅",tags:[["名古屋站","#E2F1F7"],["小孩 OK","#E7F2DF"]]},
+  {n:"山本屋本店",d:"味噌煮込烏龍麵，冬天很暖，麵偏硬是正常的。",q:"山本屋本店 エスカ店",tags:[["名古屋站","#E2F1F7"],["冬天必吃","#FDF1CF"]]},
+  {n:"世界の山ちゃん",d:"胡椒炸雞翅（手羽先），分店多，晚上外帶也方便。",q:"世界の山ちゃん 名駅",tags:[["分店多","#FDF1CF"],["可外帶","#FCE3DD"]]},
+  {n:"あつた蓬萊軒 松坂屋店",d:"鰻魚飯三吃的老店，在榮，1/2 下午逛榮時順路。排隊久，早點去。",q:"あつた蓬莱軒 松坂屋店",tags:[["榮","#E2F1F7"],["要排隊","#FCE3DD"]]},
+  {n:"千壽 天むす",d:"一口大小的炸蝦飯糰，外帶邊走邊吃，逛大須時剛好。",q:"千寿 天むす 大須",tags:[["大須","#E2F1F7"],["可外帶","#FCE3DD"]]},
+  {n:"味仙",d:"名古屋發明的「台灣拉麵」，辣度很高，大人吃就好。",q:"味仙 名古屋駅",tags:[["名古屋站","#E2F1F7"],["很辣","#FCE3DD"]]},
+  {n:"ESCA 地下街",d:"名物店集中，下雨也不怕。1/1 元旦整條公休，其他天都有開。",q:"エスカ 名古屋",tags:[["名古屋站","#E2F1F7"],["1/1 公休","#FCE3DD"]]}
+];
+
+const STAYS = [
+  {n:"中部國際機場康福特酒店",jp:"コンフォートホテル中部国際空港",kv:[["日期","12/30（三）一晚"],["入住","15:00 起"],["退房","12/31（四）10:00 前"],["地址","愛知縣常滑市セントレア 4-2-3"]],q:"コンフォートホテル中部国際空港"},
+  {n:"華盛頓 R&B 飯店 名古屋新幹線口",jp:"R&B ホテル名古屋新幹線口",kv:[["日期","12/31（四）到 1/3（日），三晚"],["房型","連通房，禁菸，1 間"],["位置","名古屋站新幹線口（西側）"],["往返車站","走地面到太閤通口（新幹線口）約 5–7 分，推車、拖行李都好走。ESCA 的 E7 出口沒有電梯，不建議走"],["推車搭地鐵","桜通線西改札旁有電梯（EV.2）直通 JR 大廳；其他路線找車站內的電梯標示或問站務員"]],q:"R&Bホテル名古屋新幹線口"}
+];
+
+const LISTS = {
+  todo:[
+    ["t1","訂伏見屋燒肉（1/2 17:30）","小孩友善，可訂位"],
+    ["t2","線上買樂高樂園門票","順便確認 12/31 跨年活動與營業時間"],
+    ["t3","線上買名古屋港水族館門票","確認元旦營業時間與海豚表演場次"],
+    ["t4","確認名古屋城 1/2 開放時間",""],
+    ["t5","決定熱田神宮去不去","新年參拜人潮多"],
+    ["t6","μSKY 指定席（已訂好）","12/31 12:47 機場出發、1/3 06:29 名古屋出發"]
+  ],
+  prep:[
+    ["p1","護照效期 6 個月以上（全員）",""],
+    ["p2","填好 Visit Japan Web","入境、海關 QR code 截圖"],
+    ["p3","日本網卡或 eSIM",""],
+    ["p4","換日幣","小店與神社多半只收現金"],
+    ["p5","手機加好 Suica / ICOCA","名古屋的電車、地鐵都能刷"],
+    ["p6","買旅平險",""],
+    ["p7","華航線上報到、選位","起飛前 48 小時開放"],
+    ["p8","Google 地圖下載名古屋離線地圖",""],
+    ["p9","證件、訂單截圖存到手機相簿",""]
+  ],
+  pack:[
+    ["證件與錢",[["k1","護照"],["k2","日幣、信用卡"],["k3","手機、充電器、行動電源"],["k4","網卡"]]],
+    ["衣物",[["k5","羽絨外套"],["k6","發熱衣、毛衣"],["k7","帽子、圍巾、手套"],["k8","好走的鞋"],["k9","睡衣"]]],
+    ["小孩用品",[["k10","推車或背巾"],["k11","小零食、水壺"],["k12","安撫玩具、繪本"],["k13","兒童常備藥、退燒藥"],["k14","濕紙巾"]]],
+    ["盥洗與其他",[["k15","牙刷、保養品"],["k16","護唇膏、乳液"],["k17","暖暖包"],["k18","摺疊環保袋（裝伴手禮）"],["k19","常備藥"]]]
+  ]
+};
+
+/* ---------- state ---------- */
+const clone = o => JSON.parse(JSON.stringify(o));
+let overrides = {};   // dayId -> items
+let checks = {};
+let db = null;
+let current = "d0";
+let editing = false;
+let editTarget = null; // {dayId, itemId|null}
+
+function lsGet(k){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : null; }catch(e){ return null; } }
+function lsSet(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+overrides = lsGet("ngy-days") || {};
+checks = lsGet("ngy-checks") || {};
+
+const dayItems = id => overrides[id] ? overrides[id] : DEFAULT_DAYS.find(d=>d.id===id).items;
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const mapUrl = q => "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(q) + "&travelmode=transit";
+let toastT;
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove("show"),2400); }
+
+/* ---------- SVG art ---------- */
+const S = 'stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
+function bear(x,y,s,opt={}){
+  const wave = opt.wave ? `<g class="wave"><path d="M-30 4 q-16 -14 -10 -30" fill="none" stroke="#3E3A39" stroke-width="13" stroke-linecap="round"/><path d="M-30 4 q-16 -14 -10 -30" fill="none" stroke="#D9A574" stroke-width="8" stroke-linecap="round"/></g>` : "";
+  return `<g transform="translate(${x} ${y}) scale(${s})"><g class="bob">
+  <ellipse cx="0" cy="44" rx="30" ry="27" fill="#D9A574" ${S}/>
+  <ellipse cx="0" cy="50" rx="15" ry="13" fill="#FFF1DD" ${S}/>
+  ${wave}
+  <circle cx="-25" cy="-28" r="11" fill="#D9A574" ${S}/><circle cx="25" cy="-28" r="11" fill="#D9A574" ${S}/>
+  <circle cx="-25" cy="-28" r="5" fill="#B9814F"/><circle cx="25" cy="-28" r="5" fill="#B9814F"/>
+  <circle cx="0" cy="0" r="32" fill="#D9A574" ${S}/>
+  <path d="M-30 -10 Q-28 -38 0 -40 Q28 -38 30 -10 Z" fill="#A8D3E6" ${S}/>
+  <path d="M-30 -10 H30" ${S}/>
+  <circle cx="0" cy="-44" r="7" fill="#FFFCF6" ${S}/>
+  <ellipse cx="0" cy="12" rx="14" ry="10" fill="#FFF1DD" ${S}/>
+  <ellipse cx="0" cy="8" rx="5" ry="3.6" fill="#3E3A39"/>
+  <path d="M-4 16 q4 4 8 0" fill="none" stroke="#3E3A39" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="-12" cy="0" r="3.2" fill="#3E3A39"/><circle cx="12" cy="0" r="3.2" fill="#3E3A39"/>
+  <ellipse cx="-21" cy="10" rx="5" ry="3" fill="#F2A497"/><ellipse cx="21" cy="10" rx="5" ry="3" fill="#F2A497"/>
+  <path d="M-24 28 Q0 38 24 28 L24 36 Q0 46 -24 36 Z" fill="#F2A497" ${S}/>
+  <path d="M12 36 l4 18 l10 -4 l-6 -14" fill="#F2A497" ${S}/>
+  </g></g>`;
+}
+function cloud(x,y,s,cls){ return `<g class="${cls||""}"><path transform="translate(${x} ${y}) scale(${s})" d="M0 20 a14 14 0 0 1 14 -14 a18 18 0 0 1 32 -2 a14 14 0 0 1 22 16 z" fill="#FFFCF6" ${S}/></g>`; }
+function plane(x,y,s,rot){ return `<g transform="translate(${x} ${y}) rotate(${rot||0}) scale(${s})"><path d="M-30 0 Q-30 -9 -18 -9 L26 -9 Q38 -8 40 0 Q38 8 26 9 L-18 9 Q-30 9 -30 0Z" fill="#FFFCF6" ${S}/><path d="M-4 -9 L-14 -30 L-4 -30 L12 -9Z M-4 9 L-14 30 L-4 30 L12 9Z" fill="#A8D3E6" ${S}/><path d="M-24 -8 L-32 -22 L-24 -22 L-16 -8" fill="#F2A497" ${S}/><circle cx="18" cy="-2" r="2.5" fill="#3E3A39"/><circle cx="8" cy="-2" r="2.5" fill="#3E3A39"/><circle cx="-2" cy="-2" r="2.5" fill="#3E3A39"/></g>`; }
+function castle(x,y,s){ return `<g transform="translate(${x} ${y}) scale(${s})">
+  <path d="M-62 70 L62 70 L50 38 L-50 38Z" fill="#EFE6D8" ${S}/>
+  <path d="M-36 54 h18 M-6 54 h14 M22 54 h16 M-44 64 h22 M-10 64 h20 M20 64 h22" ${S} fill="none" stroke-width="2"/>
+  <rect x="-42" y="6" width="84" height="32" fill="#FFFCF6" ${S}/>
+  <path d="M-56 10 L56 10 L38 -6 L-38 -6Z" fill="#B9DAA5" ${S}/>
+  <rect x="-28" y="-28" width="56" height="22" fill="#FFFCF6" ${S}/>
+  <path d="M-40 -24 L40 -24 L24 -38 L-24 -38Z" fill="#B9DAA5" ${S}/>
+  <rect x="-15" y="-54" width="30" height="16" fill="#FFFCF6" ${S}/>
+  <path d="M-26 -50 L26 -50 L12 -64 L-12 -64Z" fill="#B9DAA5" ${S}/>
+  <path d="M-14 -64 q-8 -4 -4 -14 q4 4 8 4 z M14 -64 q8 -4 4 -14 q-4 4 -8 4 z" fill="#F6D27A" ${S} stroke-width="2.5"/>
+  <rect x="-30" y="16" width="10" height="10" rx="2" fill="#3E3A39"/><rect x="-5" y="16" width="10" height="10" rx="2" fill="#3E3A39"/><rect x="20" y="16" width="10" height="10" rx="2" fill="#3E3A39"/>
+  <rect x="-16" y="-22" width="8" height="8" rx="2" fill="#3E3A39"/><rect x="8" y="-22" width="8" height="8" rx="2" fill="#3E3A39"/>
+  </g>`; }
+function heroSVG(){
+  return `<svg viewBox="0 0 360 240" role="img" aria-label="栗子熊拉著行李，背後是名古屋城和飛機">
+  <circle cx="306" cy="46" r="22" fill="#F6D27A" ${S}/>
+  ${cloud(20,30,1,"drift")}${cloud(200,70,.8,"drift2")}
+  <g class="float">${plane(110,48,.8,-8)}</g>
+  <path d="M0 196 Q90 168 180 186 T360 178 V240 H0Z" fill="#B9DAA5" ${S}/>
+  ${castle(100,128,1)}
+  <g class="twinkle"><circle cx="40" cy="110" r="3" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2"/><circle cx="330" cy="120" r="3" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2"/><circle cx="190" cy="120" r="2.5" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2"/></g>
+  <g><rect x="290" y="152" width="44" height="44" rx="8" fill="#F6D27A" ${S}/><path d="M302 152 v-10 h20 v10" fill="none" ${S}/><circle cx="304" cy="166" r="5" fill="#F2A497" stroke="#3E3A39" stroke-width="2"/><rect x="314" y="176" width="14" height="9" rx="3" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2"/></g>
+  ${bear(250,140,.95)}
+  <path d="M276 184 L292 170" stroke="#3E3A39" stroke-width="13" stroke-linecap="round"/><path d="M276 184 L292 170" stroke="#D9A574" stroke-width="8" stroke-linecap="round"/>
+  </svg>`;
+}
+const SCENES = {
+  d0:()=>`<svg viewBox="0 0 340 110" role="img" aria-label="夜晚的飛機穿過雲朵">
+    <rect width="340" height="110" fill="#E2F1F7"/>
+    <path d="M282 22 a20 20 0 1 0 18 30 a15 15 0 1 1 -18 -30Z" fill="#F6D27A" ${S}/>
+    <g class="twinkle"><path d="M40 20 l3 6 l6 3 l-6 3 l-3 6 l-3 -6 l-6 -3 l6 -3z M230 18 l2 4 l4 2 l-4 2 l-2 4 l-2 -4 l-4 -2 l4 -2z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2"/></g>
+    ${cloud(10,70,1,"drift")}${cloud(240,78,.9,"drift2")}
+    <g class="float">${plane(150,56,1,-6)}</g></svg>`,
+  d1:()=>`<svg viewBox="0 0 340 110" role="img" aria-label="招財貓、紅色電車、積木和煙火">
+    <rect width="340" height="110" fill="#FDF1CF"/>
+    <g class="twinkle" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"><path d="M292 12 v10 M292 42 v10 M272 32 h10 M302 32 h10 M278 18 l7 7 M299 39 l7 7 M306 18 l-7 7 M285 39 l-7 7" stroke="#F2A497"/><circle cx="292" cy="32" r="4" fill="#F6D27A"/></g>
+    <path d="M0 92 H340" ${S}/>
+    <g transform="translate(46 50)"><g class="bob"><ellipse cx="0" cy="22" rx="24" ry="20" fill="#FFFCF6" ${S}/><circle cx="0" cy="-4" r="20" fill="#FFFCF6" ${S}/><path d="M-16 -16 l-2 -14 l12 8 M16 -16 l2 -14 l-12 8" fill="#F2A497" ${S}/><circle cx="-7" cy="-4" r="2.5" fill="#3E3A39"/><circle cx="7" cy="-4" r="2.5" fill="#3E3A39"/><path d="M-4 4 q4 4 8 0" fill="none" stroke="#3E3A39" stroke-width="2.5"/><path d="M-16 12 q16 8 32 0" fill="none" stroke="#F2A497" stroke-width="5"/><circle cx="0" cy="18" r="5" fill="#F6D27A" ${S} stroke-width="2"/><g class="wave"><ellipse cx="22" cy="-14" rx="7" ry="11" fill="#FFFCF6" ${S}/></g></g></g>
+    <g class="drift"><rect x="110" y="56" width="110" height="34" rx="12" fill="#F2A497" ${S}/><rect x="122" y="63" width="18" height="13" rx="3" fill="#E2F1F7" ${S} stroke-width="2"/><rect x="148" y="63" width="18" height="13" rx="3" fill="#E2F1F7" ${S} stroke-width="2"/><rect x="174" y="63" width="18" height="13" rx="3" fill="#E2F1F7" ${S} stroke-width="2"/><circle cx="132" cy="92" r="6" fill="#3E3A39"/><circle cx="198" cy="92" r="6" fill="#3E3A39"/></g>
+    <g transform="translate(252 60)"><rect x="0" y="12" width="40" height="20" rx="3" fill="#A8D3E6" ${S}/><rect x="10" y="-8" width="40" height="20" rx="3" fill="#F6D27A" ${S}/><rect x="-8" y="-28" width="34" height="20" rx="3" fill="#B9DAA5" ${S}/><circle cx="10" cy="-30" r="3" fill="#B9DAA5" ${S} stroke-width="2"/></g>
+    </svg>`,
+  d2:()=>`<svg viewBox="0 0 340 110" role="img" aria-label="元旦日出、跳躍的海豚和企鵝">
+    <rect width="340" height="110" fill="#E2F1F7"/>
+    <path d="M30 70 a34 34 0 0 1 68 0Z" fill="#F2A497" ${S}/>
+    <g stroke="#3E3A39" stroke-width="3" stroke-linecap="round"><path d="M64 20 v8 M30 34 l6 6 M98 34 l-6 6"/></g>
+    <path d="M0 78 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 V110 H0Z" fill="#A8D3E6" ${S}/>
+    <g class="float"><path d="M150 76 Q160 30 210 34 Q226 36 232 44 Q220 44 214 48 Q200 52 190 66 Q178 80 160 84Z" fill="#B7C9D3" ${S}/><path d="M196 36 l6 -14 l8 14" fill="#B7C9D3" ${S}/><circle cx="216" cy="42" r="2.5" fill="#3E3A39"/></g>
+    <g transform="translate(286 62)"><g class="bob"><ellipse cx="0" cy="0" rx="16" ry="22" fill="#3E3A39"/><ellipse cx="0" cy="4" rx="10" ry="16" fill="#FFFCF6"/><circle cx="-5" cy="-10" r="2" fill="#FFFCF6"/><circle cx="5" cy="-10" r="2" fill="#FFFCF6"/><path d="M-4 -5 h8 l-4 5z" fill="#F6D27A"/><path d="M-8 22 h6 M2 22 h6" stroke="#F6D27A" stroke-width="4" stroke-linecap="round"/></g></g>
+    </svg>`,
+  d3:()=>`<svg viewBox="0 0 340 110" role="img" aria-label="名古屋城、鳥居和兔子">
+    <rect width="340" height="110" fill="#E7F2DF"/>
+    ${cloud(140,14,.7,"drift")}
+    ${castle(70,44,.62)}
+    <path d="M0 92 H340" ${S}/>
+    <g transform="translate(200 40)"><path d="M-6 0 H66 M0 10 H60" ${S} stroke="#3E3A39"/><path d="M-8 -2 Q30 -10 68 -2 L66 6 Q30 0 -6 6Z" fill="#F2A497" ${S}/><rect x="2" y="8" width="8" height="44" fill="#F2A497" ${S}/><rect x="50" y="8" width="8" height="44" fill="#F2A497" ${S}/><rect x="0" y="14" width="60" height="6" fill="#F2A497" ${S}/></g>
+    <g transform="translate(300 74)"><g class="bob"><ellipse cx="0" cy="6" rx="16" ry="13" fill="#FFFCF6" ${S}/><ellipse cx="-6" cy="-18" rx="5" ry="13" fill="#FFFCF6" ${S}/><ellipse cx="6" cy="-18" rx="5" ry="13" fill="#FFFCF6" ${S}/><circle cx="-5" cy="2" r="2" fill="#3E3A39"/><circle cx="5" cy="2" r="2" fill="#3E3A39"/><ellipse cx="-9" cy="8" rx="3" ry="2" fill="#F2A497"/><ellipse cx="9" cy="8" rx="3" ry="2" fill="#F2A497"/></g></g>
+    </svg>`,
+  d4:()=>`<svg viewBox="0 0 340 110" role="img" aria-label="栗子熊揮手，飛機起飛回家">
+    <rect width="340" height="110" fill="#FCE3DD"/>
+    ${cloud(150,60,.9,"drift")}
+    <g class="float">${plane(240,40,.9,-16)}</g>
+    <path d="M0 96 H340" ${S}/>
+    ${bear(70,52,.62,{wave:true})}
+    <path d="M140 30 c-6 -10 -20 -4 -14 6 l14 12 l14 -12 c6 -10 -8 -16 -14 -6z" fill="#F2A497" ${S} class="twinkle"/>
+    </svg>`
+};
+function planeIcon(back){ return `<svg viewBox="-44 -36 88 72" aria-hidden="true">${plane(0,0,.9,back?180:0)}</svg>`; }
+
+/* ---------- render: static ---------- */
+$("#heroArt").innerHTML = heroSVG();
+$("#footArt").innerHTML = `<svg viewBox="0 0 120 120" aria-hidden="true">${bear(60,52,1,{wave:true})}</svg>`;
+
+$("#flights").innerHTML = FLIGHTS.map(f=>`
+  <article class="card flight ${f.cls}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+      <span class="tag">${f.label}</span><span style="font-size:14px">${f.date}</span>
+    </div>
+    <div class="route">
+      <div><div class="t">${f.dep}</div><div class="c">${f.from}</div></div>
+      <div class="mid">${planeIcon(false)}</div>
+      <div style="text-align:right"><div class="t">${f.arr}</div><div class="c">${f.to}</div></div>
+    </div>
+    <div class="fmeta"><span>${f.no} 中華航空</span><span>${f.fromN} 到 ${f.toN}</span><span>飛行 ${f.dur}</span><span>${f.plane}</span></div>
+  </article>`).join("");
+
+$("#gachaList").innerHTML = GACHA.map(f=>`
+  <article class="card">
+    <h4>${esc(f.n)}</h4>
+    <p>${esc(f.d)}</p>
+    <div class="row">${f.tags.map(t=>`<span class="pill" style="background:${t[1]}">${esc(t[0])}</span>`).join("")}
+      <a class="btn small coral" href="${mapUrl(f.q)}" target="_blank" rel="noopener">看路線</a></div>
+  </article>`).join("");
+$("#foodList").innerHTML = FOOD.map(f=>`
+  <article class="card">
+    <h4>${esc(f.n)}</h4>
+    <p>${esc(f.d)}</p>
+    <div class="row">${f.tags.map(t=>`<span class="pill" style="background:${t[1]}">${esc(t[0])}</span>`).join("")}
+      <a class="btn small yellow" href="${mapUrl(f.q)}" target="_blank" rel="noopener">看路線</a></div>
+  </article>`).join("");
+
+$("#stays").innerHTML = STAYS.map(s=>`
+  <article class="card stay">
+    <h4>${esc(s.n)}</h4><div class="jp">${esc(s.jp)}</div>
+    <dl class="kv">${s.kv.map(k=>`<dt>${esc(k[0])}</dt><dd>${esc(k[1])}</dd>`).join("")}</dl>
+    <a class="btn small mizu" href="${mapUrl(s.q)}" target="_blank" rel="noopener">看路線</a>
+  </article>`).join("");
+
+/* ---------- render: checklists ---------- */
+function liHTML([k,t,s]){ return `<li><label><input type="checkbox" data-k="${k}" ${checks[k]?"checked":""}><span>${esc(t)}${s?`<small>${esc(s)}</small>`:""}</span></label></li>`; }
+function renderLists(){
+  $("#list-todo").innerHTML = LISTS.todo.map(liHTML).join("");
+  $("#list-prep").innerHTML = LISTS.prep.map(liHTML).join("");
+  $("#list-pack").innerHTML = LISTS.pack.map(([g,items])=>`<div class="group-t"><span class="pill">${esc(g)}</span></div><ul class="list">${items.map(([k,t])=>liHTML([k,t,""])).join("")}</ul>`).join("");
+  updateProgress();
+}
+function updateProgress(){
+  const sets = {todo:LISTS.todo.map(x=>x[0]), prep:LISTS.prep.map(x=>x[0]), pack:LISTS.pack.flatMap(g=>g[1].map(x=>x[0]))};
+  for (const [name,keys] of Object.entries(sets)){
+    const done = keys.filter(k=>checks[k]).length;
+    $("#bar-"+name).style.width = (done/keys.length*100)+"%";
+    $("#cnt-"+name).textContent = done+"/"+keys.length;
+  }
+}
+document.addEventListener("change", e=>{
+  const k = e.target && e.target.dataset && e.target.dataset.k;
+  if (!k) return;
+  checks[k] = e.target.checked;
+  updateProgress();
+  saveCheck(k, e.target.checked);
+});
+
+/* ---------- render: days ---------- */
+function renderTabs(){
+  $("#tabs").innerHTML = DEFAULT_DAYS.map(d=>`<button class="tab" role="tab" type="button" data-day="${d.id}" aria-selected="${d.id===current}"><span class="d">${d.date}</span><span class="w">週${d.wd}</span></button>`).join("");
+}
+function renderDay(animate){
+  const d = DEFAULT_DAYS.find(x=>x.id===current);
+  $("#scene").innerHTML = SCENES[current]();
+  $("#dayTitle").textContent = d.date + "（" + d.wd + "）" + d.title;
+  const items = dayItems(current);
+  const tl = $("#timeline");
+  if (!items.length){ tl.innerHTML = `<li style="display:block"><div class="empty">這天還沒有行程，按下方「新增行程」開始排。</div></li>`; }
+  else tl.innerHTML = items.map((x,i)=>`${i>0&&x.go?goHTML(x.go):""}
+    <li class="${x.must?"must":""}">
+      <div class="time">${esc(x.time)}</div>
+      <div class="pin" aria-hidden="true"></div>
+      <div class="box">
+        <div class="ttl">${esc(x.title)}${x.must?'<span class="must-b">必去</span>':""}</div>
+        ${x.memo?`<div class="memo">${esc(x.memo)}</div>`:""}
+        ${babyNote(x)?`<div class="baby">${BOTTLE}<span>${esc(babyNote(x))}</span></div>`:""}
+        <div class="row">
+          ${x.tag && x.tag!=="—"?`<span class="pill" style="background:${TAGS[x.tag]||"#FFFCF6"}">${esc(x.tag)}</span>`:""}
+          ${x.place?`<a class="btn small" href="${mapUrl(x.place)}" target="_blank" rel="noopener">Google 地圖路線</a>`:""}
+          ${editing?`<span class="edit-tools">
+            <button class="icon-btn" type="button" data-act="up" data-i="${i}" aria-label="往上移" ${i===0?"disabled":""}>▲</button>
+            <button class="icon-btn" type="button" data-act="down" data-i="${i}" aria-label="往下移" ${i===items.length-1?"disabled":""}>▼</button>
+            <button class="icon-btn" type="button" data-act="edit" data-i="${i}" aria-label="修改">✎</button>
+            <button class="icon-btn" type="button" data-act="del" data-i="${i}" aria-label="刪除">✕</button></span>`:""}
+        </div>
+      </div>
+    </li>`).join("");
+  $("#addWrap").innerHTML = editing ? `<div class="add-row" style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn waka small" type="button" data-act="add">新增行程</button><button class="btn small" type="button" data-act="reset">還原這天的原始行程</button></div>` : "";
+  if (animate){
+    const w = $("#dayWrap"); w.classList.remove("bounce"); void w.offsetWidth; w.classList.add("bounce");
+  }
+}
+$("#tabs").addEventListener("click", e=>{
+  const b = e.target.closest(".tab"); if (!b) return;
+  current = b.dataset.day;
+  document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-selected", t.dataset.day===current));
+  renderDay(true);
+});
+$("#editBtn").addEventListener("click", ()=>{
+  editing = !editing;
+  $("#editBtn").setAttribute("aria-pressed", editing);
+  $("#editBtn").textContent = editing ? "完成編輯" : "編輯行程";
+  $("#editBtn").classList.toggle("yellow", editing);
+  renderDay(false);
+});
+$("#dayWrap").addEventListener("click", e=>{
+  const b = e.target.closest("[data-act]"); if (!b) return;
+  const act = b.dataset.act, i = +b.dataset.i;
+  const items = clone(dayItems(current));
+  if (act==="up" && i>0){ [items[i-1],items[i]]=[items[i],items[i-1]]; commitDay(current, items); }
+  else if (act==="down" && i<items.length-1){ [items[i+1],items[i]]=[items[i],items[i+1]]; commitDay(current, items); }
+  else if (act==="del"){ if (confirm("刪除「"+items[i].title+"」？")){ items.splice(i,1); commitDay(current, items); } }
+  else if (act==="edit"){ openSheet(items[i]); }
+  else if (act==="add"){ openSheet(null); }
+  else if (act==="reset"){ if (confirm("把這天換回最初的行程？大家看到的都會一起還原。")) commitDay(current, clone(DEFAULT_DAYS.find(d=>d.id===current).items)); }
+});
+
+/* ---------- edit sheet ---------- */
+$("#fTag").innerHTML = Object.keys(TAGS).map(t=>`<option value="${t}">${t==="—"?"不標示":t}</option>`).join("");
+function openSheet(item){
+  editTarget = item ? item.id : null;
+  $("#sheetTitle").textContent = item ? "修改行程" : "新增行程";
+  $("#fTime").value = item ? item.time : "";
+  $("#fTitle").value = item ? item.title : "";
+  $("#fPlace").value = item ? item.place : "";
+  $("#fMemo").value = item ? item.memo : "";
+  $("#fGo").value = item ? (item.go||"") : "";
+  $("#fTag").value = item && TAGS[item.tag] ? item.tag : "—";
+  $("#fMust").checked = item ? item.must : false;
+  $("#sheet").classList.add("open"); $("#sheetBg").classList.add("open");
+  setTimeout(()=>$("#fTitle").focus(), 30);
+}
+function closeSheet(){ $("#sheet").classList.remove("open"); $("#sheetBg").classList.remove("open"); }
+$("#cancelBtn").addEventListener("click", closeSheet);
+$("#sheetBg").addEventListener("click", closeSheet);
+document.addEventListener("keydown", e=>{ if (e.key==="Escape") closeSheet(); });
+$("#saveBtn").addEventListener("click", ()=>{
+  const title = $("#fTitle").value.trim();
+  if (!title){ toast("請填行程名稱"); $("#fTitle").focus(); return; }
+  const data = {time:$("#fTime").value, title, place:$("#fPlace").value.trim(), memo:$("#fMemo").value.trim(), go:$("#fGo").value.trim(), tag:$("#fTag").value, must:$("#fMust").checked};
+  const items = clone(dayItems(current));
+  if (editTarget){ const k = items.findIndex(x=>x.id===editTarget); if (k>-1) items[k] = Object.assign(items[k], data); }
+  else {
+    const n = Object.assign({id:"i"+Math.random().toString(36).slice(2,9)}, data);
+    let pos = items.length;
+    if (n.time){ const k = items.findIndex(x=>x.time && x.time > n.time); if (k>-1) pos = k; }
+    items.splice(pos,0,n);
+  }
+  closeSheet();
+  commitDay(current, items);
+});
+
+/* ---------- sync: Google Apps Script / claude.ai / 本機 ---------- */
+const R = { mode:"local", pass: lsGet("ngy-pass") || "", pending:0, db:null, sample:null, timer:null };
+const sheetOpen = () => $("#sheet").classList.contains("open");
+
+function setSync(state){
+  const wrap = $("#syncWrap");
+  if (state==="live"){ wrap.innerHTML = `<span class="sync live"><i></i><span>共同編輯已連線</span></span>`; return; }
+  if (state==="offline"){ wrap.innerHTML = `<span class="sync"><i></i><span>暫時連不上，先存在這支手機</span></span>`; return; }
+  if (state==="needpass"){ wrap.innerHTML = `<button class="sync" type="button" id="openPass"><i></i><span>輸入同行密碼，開啟共同編輯</span></button>`; $("#openPass").addEventListener("click", openPass); return; }
+  wrap.innerHTML = `<span class="sync"><i></i><span>行程存在這支手機</span></span>`;
+}
+function showAI(on){ $("#ai").hidden = !on; $("#navAi").hidden = !on; }
+
+function applyRemote(data){
+  if (R.pending > 0) return;
+  const days = data.days || {};
+  DEFAULT_DAYS.forEach(d=>{
+    const v = days[d.id];
+    if (v && Array.isArray(v.items)) overrides[d.id] = v.items; else delete overrides[d.id];
+  });
+  checks = Object.assign({}, data.checks || {});
+  lsSet("ngy-days", overrides); lsSet("ngy-checks", checks);
+  if (!sheetOpen()) renderDay(false);
+  renderLists();
+}
+async function gas(body){
+  const res = await fetch(CONFIG.SYNC_URL, {method:"POST", body:JSON.stringify(Object.assign({pass:R.pass}, body))});
+  return res.json();
+}
+async function pull(){
+  try{
+    const res = await fetch(CONFIG.SYNC_URL + "?action=load&pass=" + encodeURIComponent(R.pass));
+    const d = await res.json();
+    if (d.ok){ R.mode="gas"; setSync("live"); showAI(true); applyRemote(d); return true; }
+    if (d.error==="bad_pass"){ stopPolling(); R.mode="local"; R.pass=""; lsSet("ngy-pass",""); setSync("needpass"); showAI(false); toast("同行密碼不對"); }
+    return false;
+  }catch(e){ if (R.mode==="gas") setSync("offline"); return false; }
+}
+function startPolling(){ stopPolling(); R.timer = setInterval(()=>{ if (document.visibilityState==="visible") pull(); }, 20000); }
+function stopPolling(){ if (R.timer) clearInterval(R.timer); R.timer = null; }
+document.addEventListener("visibilitychange", ()=>{ if (R.mode==="gas" && document.visibilityState==="visible") pull(); });
+
+function openPass(){ $("#fPass").value=""; $("#passSheet").classList.add("open"); $("#sheetBg").classList.add("open"); setTimeout(()=>$("#fPass").focus(),30); }
+function closePass(){ $("#passSheet").classList.remove("open"); $("#sheetBg").classList.remove("open"); }
+$("#passCancel").addEventListener("click", closePass);
+$("#sheetBg").addEventListener("click", closePass);
+document.addEventListener("keydown", e=>{ if (e.key==="Escape") closePass(); });
+$("#passSave").addEventListener("click", async ()=>{
+  const p = $("#fPass").value.trim(); if (!p) return;
+  R.pass = p; closePass();
+  if (await pull()){ lsSet("ngy-pass", p); startPolling(); toast("已連線，大家的修改會同步"); }
+});
+
+const queues = {};
+function enqueue(key, fn){ queues[key] = (queues[key]||Promise.resolve()).then(fn, fn); return queues[key]; }
+
+function commitDay(id, items){
+  overrides[id] = items;
+  lsSet("ngy-days", overrides);
+  renderDay(false);
+  if (R.mode==="gas"){
+    R.pending++;
+    enqueue("day-"+id, ()=>gas({action:"saveDay", id, items}).then(r=>toast(r.ok?"已同步給同行的人":"沒有同步成功，先存在這支手機"), ()=>toast("連不上，先存在這支手機")).finally(()=>R.pending--));
+  } else if (R.mode==="claude"){
+    enqueue("day-"+id, ()=>R.db.doc("days/"+id).set({items:clone(items), updatedAt:Date.now()}).then(()=>toast("已同步給同行的人"), ()=>toast("沒有編輯權限，變更只存在這支手機")));
+  }
+}
+function saveCheck(k, v){
+  lsSet("ngy-checks", checks);
+  if (R.mode==="gas"){
+    R.pending++;
+    enqueue("checks", ()=>gas({action:"check", k, v}).catch(()=>{}).finally(()=>R.pending--));
+  } else if (R.mode==="claude"){
+    enqueue("checks", ()=>R.db.doc("checks/main").update({[k]:v}).catch(()=>R.db.doc("checks/main").set(Object.assign({}, checks))).catch(()=>toast("沒有編輯權限，打勾只存在這支手機")));
+  }
+}
+
+function connectClaude(){
+  if (!window.claude || typeof window.claude.use !== "function") return;
+  window.claude.use("db").then(d=>{
+    if (!d || R.mode==="gas") return;
+    R.db = d; R.mode = "claude"; setSync("live");
+    DEFAULT_DAYS.forEach(day=>{
+      d.doc("days/"+day.id).onSnapshot(snap=>{
+        const data = snap.exists ? snap.data() : null;
+        if (data && Array.isArray(data.items)) overrides[day.id] = clone(data.items); else delete overrides[day.id];
+        lsSet("ngy-days", overrides);
+        if (day.id===current && !sheetOpen()) renderDay(false);
+      }, ()=>setSync("offline"));
+    });
+    d.doc("checks/main").onSnapshot(snap=>{
+      checks = Object.assign({}, snap.exists ? snap.data() : {});
+      lsSet("ngy-checks", checks); renderLists();
+    }, ()=>{});
+  }).catch(()=>{});
+  window.claude.use("sample").then(s=>{ if (s && R.mode!=="gas"){ R.sample = s; showAI(true); } }).catch(()=>{});
+}
+
+/* ---------- ask AI ---------- */
+const CHIPS = ["這天行程會不會太趕？","下雨的話有什麼備案？","附近有什麼適合小孩的午餐？","這天交通怎麼走最順？","有什麼要提前預約的？"];
+let aiHistory = [], aiBusy = false;
+const miniBear = `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="9" cy="10" r="6" fill="#D9A574" stroke="#3E3A39" stroke-width="2.5"/><circle cx="31" cy="10" r="6" fill="#D9A574" stroke="#3E3A39" stroke-width="2.5"/><circle cx="20" cy="22" r="14" fill="#D9A574" stroke="#3E3A39" stroke-width="2.5"/><ellipse cx="20" cy="27" rx="7" ry="5" fill="#FFF1DD" stroke="#3E3A39" stroke-width="2"/><circle cx="15" cy="20" r="1.8" fill="#3E3A39"/><circle cx="25" cy="20" r="1.8" fill="#3E3A39"/><ellipse cx="20" cy="25.5" rx="2.4" ry="1.7" fill="#3E3A39"/></svg>`;
+function fmt(t){ return esc(t).replace(/\*\*(.+?)\*\*/g,"<b style=\"font-weight:400;background:var(--yama-soft);padding:0 3px;border-radius:4px\">$1</b>").replace(/^#+\s*/gm,"").replace(/^[-*]\s+/gm,"・").replace(/\n/g,"<br>"); }
+function dayText(d){ return d.date+"（週"+d.wd+"）"+d.title+"\n"+dayItems(d.id).map(x=>"- "+(x.time||"（時間未定）")+" "+x.title+(x.must?"【必去】":"")+(x.tag&&x.tag!=="—"?"〔"+x.tag+"〕":"")+(x.go?"（從上一站："+x.go+"）":"")+(x.memo?"："+x.memo:"")).join("\n"); }
+function contextText(){
+  const scope = $("#aiScope").value;
+  const days = scope==="all" ? DEFAULT_DAYS : DEFAULT_DAYS.filter(d=>d.id===current);
+  return "你是一位熟悉名古屋的旅遊顧問，幫一個台灣家庭（兩個大人加一位會午睡的小孩苡澄）調整行程。\n"+
+  "旅程：2026/12/30 晚上抵達中部國際機場，住機場旁康福特酒店一晚；12/31 到 1/3 住名古屋站新幹線口的 R&B 飯店；1/3 09:50 從中部機場飛回桃園。\n"+
+  "回答規則：用繁體中文、口語、簡潔（約 250 字內），可以用短條列；具體說出地名、時間、交通方式；注意日本新年期間（12/31–1/3）很多店休息或人潮多；你無法上網查即時資訊，營業時間或票價請提醒對方再確認；不要捏造店家。\n\n"+
+  (scope==="all"?"全部行程：\n":"目前討論的這一天：\n")+days.map(dayText).join("\n\n");
+}
+function addMsg(cls, html){ const d=document.createElement("div"); d.className="msg "+cls; d.innerHTML = cls.startsWith("bot") ? miniBear+'<div class="txt">'+html+'</div>' : html; $("#chat").appendChild(d); return d; }
+async function askAI(q){
+  q = (q||"").trim();
+  if (!q || aiBusy) return;
+  aiBusy = true; $("#aiSend").disabled = true; $("#aiInput").value = "";
+  addMsg("me", esc(q));
+  const bot = addMsg("bot", '<span class="thinking"><i></i><i></i><i></i></span>');
+  const txt = bot.querySelector(".txt");
+  const msgs = aiHistory.concat([{role:"user",content:contextText()+"\n\n問題："+q}]);
+  try{
+    let out = "";
+    if (R.mode==="gas"){
+      const r = await gas({action:"ask", messages:msgs});
+      if (!r.ok) throw {code:r.error};
+      out = r.text || "";
+    } else if (R.sample){
+      const res = await R.sample(msgs, {cache:false, onText:({text})=>{ if (text) txt.innerHTML = fmt(text); }});
+      out = (res && res.text) || "";
+    } else throw {code:"unavailable"};
+    txt.innerHTML = fmt(out) || "沒有收到回答，再問一次看看。";
+    aiHistory = msgs.concat([{role:"assistant",content:out}]).slice(-6);
+    while (aiHistory.length && aiHistory[0].role!=="user") aiHistory.shift();
+  }catch(e){
+    bot.classList.add("err");
+    const code = e && e.code;
+    txt.textContent = code==="rate_limited" ? "這小時問太多次了，晚點再問。"
+      : code==="no_api_key" ? "還沒設定 AI 金鑰，請看 README 的設定步驟。"
+      : code==="not_granted" ? "沒有開啟 AI 權限。"
+      : "這次沒有回答成功，再送一次看看。";
+  }finally{
+    aiBusy = false; $("#aiSend").disabled = false;
+    bot.scrollIntoView({block:"nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+  }
+}
+$("#aiChips").innerHTML = CHIPS.map(c=>`<button class="chip" type="button">${esc(c)}</button>`).join("");
+$("#aiChips").addEventListener("click", e=>{ const b=e.target.closest(".chip"); if (b) askAI(b.textContent); });
+$("#aiSend").addEventListener("click", ()=>askAI($("#aiInput").value));
+$("#aiInput").addEventListener("keydown", e=>{ if (e.key==="Enter" && !e.shiftKey && !e.isComposing){ e.preventDefault(); askAI($("#aiInput").value); } });
+$("#aiClear").addEventListener("click", ()=>{ aiHistory=[]; $("#chat").innerHTML=""; });
+
+/* ---------- countdown ---------- */
+const DEPART = new Date("2026-12-30T17:15:00+08:00").getTime();
+const BACK = new Date("2027-01-03T12:15:00+08:00").getTime();
+function tick(){
+  const now = Date.now(), diff = DEPART - now;
+  if (diff > 86400000){ $("#cdText").textContent="距離出發還有"; $("#cdNum").textContent=Math.floor(diff/86400000); $("#cdUnit").textContent="天"; }
+  else if (diff > 0){ $("#cdText").textContent="今天出發！還有"; $("#cdNum").textContent=Math.ceil(diff/3600000); $("#cdUnit").textContent="小時"; }
+  else if (now < BACK){ $("#cdText").textContent="旅行中，玩得開心"; $("#cdNum").textContent="第"+(Math.floor((now-DEPART)/86400000)+1); $("#cdUnit").textContent="天"; }
+  else { $("#cdText").textContent="平安回家了"; $("#cdNum").textContent="✿"; $("#cdUnit").textContent="下次見"; }
+}
+
+/* ---------- nav highlight ---------- */
+const navLinks = [...document.querySelectorAll(".nav a")];
+const io = new IntersectionObserver(es=>{
+  es.forEach(en=>{ if (en.isIntersecting){ navLinks.forEach(a=>a.classList.toggle("on", a.getAttribute("href")==="#"+en.target.id)); } });
+},{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("main section[id]").forEach(s=>io.observe(s));
+
+/* ---------- init ---------- */
+(function pickToday(){
+  const now = new Date(Date.now() + 9*3600000); // Japan date
+  const md = (now.getUTCMonth()+1)+"/"+now.getUTCDate();
+  const d = DEFAULT_DAYS.find(x=>x.date===md); if (d) current = d.id;
+})();
+renderTabs(); renderDay(false); renderLists(); tick(); setInterval(tick, 60000);
+if (CONFIG.SYNC_URL){
+  if (R.pass){ pull().then(ok=>{ if (ok) startPolling(); else if (R.pass){ setSync("offline"); startPolling(); } }); }
+  else setSync("needpass");
+} else {
+  connectClaude();
+}
+})();
+</script>
+</body>
+</html>
